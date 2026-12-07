@@ -653,22 +653,22 @@ window.GEOGRAFI_DATA = {
       "options": [
         "Keseragaman penggunaan lahan dan karakteristik fisik merupakan dasar wilayah formal.",
         "Arus pekerja, bahan baku, dan distribusi menghubungkan pusat industri dengan wilayah sekitarnya.",
+        "Batas administrasi selalu menjadi satu-satunya dasar pembentukan wilayah formal.",
         "Wilayah formal dibentuk terutama oleh hubungan komuter harian, bukan keseragaman.",
-        "Wilayah fungsional tidak memiliki pusat atau hubungan antar lokasi.",
-        "Batas administrasi selalu menjadi satu-satunya dasar pembentukan wilayah formal."
+        "Wilayah fungsional tidak memiliki pusat atau hubungan antar lokasi."
       ],
       "correct": [
         0,
         1
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Keseragaman penggunaan lahan dan karakteristik fisik merupakan dasar wilayah formal.",
+        "Tepat. Arus pekerja, bahan baku, dan distribusi menghubungkan pusat industri dengan wilayah sekitarnya.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep wilayah (formal & fungsional). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep wilayah (formal & fungsional). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep wilayah (formal & fungsional). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Wilayah formal ditandai kesamaan karakteristik; B. Wilayah fungsional ditandai keterkaitan dan arus antar tempat."
+      "explanation": "Jawaban benar: A dan B.\n\nA. Keseragaman penggunaan lahan dan karakteristik fisik merupakan dasar wilayah formal.\nB. Arus pekerja, bahan baku, dan distribusi menghubungkan pusat industri dengan wilayah sekitarnya."
     },
     {
       "id": 2,
@@ -677,26 +677,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Kawasan industri baru menarik pekerja dari desa sekitar dan bahan baku dari beberapa kecamatan, sementara penggunaan lahan menjadi semakin beragam. Dua konsep wilayah apa yang membantu membaca perubahan tersebut?",
+      "stem": "Sebuah kawasan pertanian berubah setelah pabrik baru beroperasi. Perubahan keseragaman lahan dan arus komuter perlu dibaca melalui dua konsep wilayah yang berbeda. Pernyataan yang tepat adalah ...",
       "options": [
-        "Keseragaman penggunaan lahan dan karakteristik fisik merupakan dasar wilayah formal.",
-        "Arus pekerja, bahan baku, dan distribusi menghubungkan pusat industri dengan wilayah sekitarnya.",
-        "Wilayah formal dibentuk terutama oleh hubungan komuter harian, bukan keseragaman.",
-        "Wilayah fungsional tidak memiliki pusat atau hubungan antar lokasi.",
-        "Batas administrasi selalu menjadi satu-satunya dasar pembentukan wilayah formal."
+        "Arus tenaga kerja dan distribusi menunjukkan hubungan fungsional antarlokasi.",
+        "Wilayah fungsional belum tentu tidak memiliki pusat atau hubungan antar lokasi.",
+        "Kesamaan karakter lahan menjadi dasar pengelompokan wilayah formal.",
+        "Batas administrasi selalu menjadi satu-satunya dasar pembentukan wilayah formal.",
+        "Wilayah formal dibentuk terpaling menentukan oleh hubungan komuter harian, bukan keseragaman."
       ],
       "correct": [
         0,
-        1
+        2
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Arus tenaga kerja dan distribusi menunjukkan hubungan fungsional antarlokasi.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep wilayah (formal & fungsional). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Kesamaan karakter lahan menjadi dasar pengelompokan wilayah formal.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep wilayah (formal & fungsional). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep wilayah (formal & fungsional). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Wilayah formal ditandai kesamaan karakteristik; B. Wilayah fungsional ditandai keterkaitan dan arus antar tempat."
+      "explanation": "Jawaban benar: A dan C.\n\nA. Arus tenaga kerja dan distribusi menunjukkan hubungan fungsional antarlokasi.\nC. Kesamaan karakter lahan menjadi dasar pengelompokan wilayah formal."
     },
     {
       "id": 3,
@@ -708,23 +708,23 @@ window.GEOGRAFI_DATA = {
       "stem": "Penduduk lereng gunung banyak berkebun sayur, sedangkan penduduk lembah mengembangkan sawah irigasi. Dua indikator yang dapat digunakan untuk membatasi wilayah formal adalah ...",
       "options": [
         "Ketinggian dan kemiringan lereng merupakan ciri fisik wilayah.",
-        "Kesamaan mata pencaharian termasuk indikator sosial-ekonomi non-fisik.",
         "Arus perjalanan menuju satu pusat adalah ciri wilayah nodal, bukan indikator homogen.",
         "Perbedaan karakter yang sangat kontras tidak menunjukkan homogenitas.",
+        "Kesamaan mata pencaharian termasuk indikator sosial-ekonomi non-fisik.",
         "Jumlah simpul transportasi adalah ukuran jaringan, bukan kesamaan karakter wilayah."
       ],
       "correct": [
         0,
-        1
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Ketinggian dan kemiringan lereng merupakan ciri fisik wilayah.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator wilayah formal (homogen). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator wilayah formal (homogen). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Kesamaan mata pencaharian termasuk indikator sosial-ekonomi non-fisik.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator wilayah formal (homogen). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Ketinggian dan kemiringan lereng; B. Mata pencaharian dominan penduduk."
+      "explanation": "Jawaban benar: A dan D.\n\nA. Ketinggian dan kemiringan lereng merupakan ciri fisik wilayah.\nD. Kesamaan mata pencaharian termasuk indikator sosial-ekonomi non-fisik."
     },
     {
       "id": 4,
@@ -733,26 +733,26 @@ window.GEOGRAFI_DATA = {
       "level": "C3",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Peneliti memetakan wilayah homogen di sekitar gunung api. Ia ingin menggabungkan ciri lingkungan dan aktivitas penduduk. Dua indikator yang paling tepat adalah ...",
+      "stem": "Dalam pemetaan wilayah homogen, analis membandingkan relief fisik dan kegiatan ekonomi penduduk. Dua indikator yang paling tepat digunakan adalah ...",
       "options": [
-        "Ketinggian dan kemiringan lereng merupakan ciri fisik wilayah.",
-        "Kesamaan mata pencaharian termasuk indikator sosial-ekonomi non-fisik.",
+        "Pola mata pencaharian yang dominan dan serupa dapat menjadi kriteria sosial-ekonomi wilayah formal.",
+        "Jumlah simpul transportasi adalah ukuran jaringan, tidak dapat dianggap sebagai kesamaan karakter wilayah.",
         "Arus perjalanan menuju satu pusat adalah ciri wilayah nodal, bukan indikator homogen.",
-        "Perbedaan karakter yang sangat kontras tidak menunjukkan homogenitas.",
-        "Jumlah simpul transportasi adalah ukuran jaringan, bukan kesamaan karakter wilayah."
+        "Perbedaan karakter yang sangat kontras belum tentu tidak menunjukkan homogenitas.",
+        "Keserupaan relief, elevasi, atau kemiringan lereng dapat menjadi kriteria fisik wilayah homogen."
       ],
       "correct": [
         0,
-        1
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Pola mata pencaharian yang dominan dan serupa dapat menjadi kriteria sosial-ekonomi wilayah formal.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator wilayah formal (homogen). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator wilayah formal (homogen). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator wilayah formal (homogen). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Keserupaan relief, elevasi, atau kemiringan lereng dapat menjadi kriteria fisik wilayah homogen."
       ],
-      "explanation": "A. Ketinggian dan kemiringan lereng; B. Mata pencaharian dominan penduduk."
+      "explanation": "Jawaban benar: A dan E.\n\nA. Pola mata pencaharian yang dominan dan serupa dapat menjadi kriteria sosial-ekonomi wilayah formal.\nE. Keserupaan relief, elevasi, atau kemiringan lereng dapat menjadi kriteria fisik wilayah homogen."
     },
     {
       "id": 5,
@@ -763,24 +763,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "RTRW provinsi menetapkan hutan lindung di hulu dan kawasan industri di dataran yang telah dialokasikan untuk budi daya. Dua tindakan spasial yang paling tepat adalah ...",
       "options": [
+        "Mengabaikan daya dukung membuat rencana tidak berkelanjutan.",
         "Batas kawasan lindung dan koridor ekologis menjaga fungsi resapan, habitat, dan perlindungan.",
         "Lokasi industri harus sesuai pola ruang dan didukung kajian lingkungan.",
-        "Membangun industri di hutan lindung memperbesar konflik pemanfaatan ruang.",
-        "Mengabaikan daya dukung membuat rencana tidak berkelanjutan.",
-        "Menghapus pengawasan melemahkan pengendalian pemanfaatan ruang."
+        "Menghapus pengawasan melemahkan pengendalian pemanfaatan ruang.",
+        "Membangun industri di hutan lindung memperbesar konflik pemanfaatan ruang."
       ],
       "correct": [
-        0,
-        1
+        1,
+        2
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator rencana tata ruang wilayah (rtrw). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Batas kawasan lindung dan koridor ekologis menjaga fungsi resapan, habitat, dan perlindungan.",
+        "Tepat. Lokasi industri harus sesuai pola ruang dan didukung kajian lingkungan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator rencana tata ruang wilayah (rtrw). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator rencana tata ruang wilayah (rtrw). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Menetapkan batas lindung dan koridor ekologis; B. Mengarahkan industri ke zona budi daya yang sesuai."
+      "explanation": "Jawaban benar: B dan C.\n\nB. Batas kawasan lindung dan koridor ekologis menjaga fungsi resapan, habitat, dan perlindungan.\nC. Lokasi industri harus sesuai pola ruang dan didukung kajian lingkungan."
     },
     {
       "id": 6,
@@ -789,26 +789,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Pemerintah menemukan pabrik beroperasi di luar zona industri dan mengganggu kawasan resapan. Dua tindakan penataan ruang yang sesuai prinsip RTRW adalah ...",
+      "stem": "Sebuah kabupaten harus melindungi daerah resapan sekaligus menyediakan lokasi untuk investasi manufaktur. Dua arahan pemanfaatan ruang yang paling sesuai adalah ...",
       "options": [
-        "Batas kawasan lindung dan koridor ekologis menjaga fungsi resapan, habitat, dan perlindungan.",
-        "Lokasi industri harus sesuai pola ruang dan didukung kajian lingkungan.",
         "Membangun industri di hutan lindung memperbesar konflik pemanfaatan ruang.",
-        "Mengabaikan daya dukung membuat rencana tidak berkelanjutan.",
+        "Kegiatan industri diarahkan ke zona budi daya yang sesuai peruntukannya.",
+        "Mengabaikan daya dukung membuat rencana belum tentu tidak berkelanjutan.",
+        "Delineasi kawasan lindung dan koridor ekologis perlu menjaga resapan serta habitat.",
         "Menghapus pengawasan melemahkan pengendalian pemanfaatan ruang."
       ],
       "correct": [
-        0,
-        1
+        1,
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator rencana tata ruang wilayah (rtrw). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Kegiatan industri diarahkan ke zona budi daya yang sesuai peruntukannya.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator rencana tata ruang wilayah (rtrw). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Delineasi kawasan lindung dan koridor ekologis perlu menjaga resapan serta habitat.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator rencana tata ruang wilayah (rtrw). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Menetapkan batas lindung dan koridor ekologis; B. Mengarahkan industri ke zona budi daya yang sesuai."
+      "explanation": "Jawaban benar: B dan D.\n\nB. Kegiatan industri diarahkan ke zona budi daya yang sesuai peruntukannya.\nD. Delineasi kawasan lindung dan koridor ekologis perlu menjaga resapan serta habitat."
     },
     {
       "id": 7,
@@ -819,24 +819,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Kemacetan metropolitan mendorong pembangunan MRT dan LRT. Dua elemen struktur ruang yang perlu diperkuat agar sistem tersebut efektif adalah ...",
       "options": [
+        "Mengurangi konektivitas pejalan kaki membuat akses menuju stasiun semakin sulit.",
         "Koridor rel dan angkutan pengumpan meningkatkan kapasitas pergerakan massal.",
-        "Simpul transit yang terhubung dengan pusat kegiatan membuat perjalanan antarmoda lebih mudah.",
         "Memperlebar parkir kendaraan pribadi saja tidak memperkuat angkutan massal.",
         "Memisahkan halte dari kawasan permukiman justru mengurangi aksesibilitas.",
-        "Mengurangi konektivitas pejalan kaki membuat akses menuju stasiun semakin sulit."
+        "Simpul transit yang terhubung dengan pusat kegiatan membuat perjalanan antarmoda lebih mudah."
       ],
       "correct": [
-        0,
-        1
+        1,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator elemen tata ruang wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Koridor rel dan angkutan pengumpan meningkatkan kapasitas pergerakan massal.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator elemen tata ruang wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator elemen tata ruang wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Simpul transit yang terhubung dengan pusat kegiatan membuat perjalanan antarmoda lebih mudah."
       ],
-      "explanation": "A. Jaringan transportasi rel dan pengumpan; B. Pusat kegiatan/simpul transit yang terintegrasi."
+      "explanation": "Jawaban benar: B dan E.\n\nB. Koridor rel dan angkutan pengumpan meningkatkan kapasitas pergerakan massal.\nE. Simpul transit yang terhubung dengan pusat kegiatan membuat perjalanan antarmoda lebih mudah."
     },
     {
       "id": 8,
@@ -845,26 +845,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Sebuah kota akan mengembangkan transportasi massal berbasis rel. Dua komponen tata ruang yang harus diintegrasikan sejak tahap perencanaan adalah ...",
+      "stem": "Koridor LRT direncanakan melewati kawasan permukiman padat dan pusat perkantoran. Dua komponen struktur ruang yang perlu diintegrasikan adalah ...",
       "options": [
-        "Koridor rel dan angkutan pengumpan meningkatkan kapasitas pergerakan massal.",
-        "Simpul transit yang terhubung dengan pusat kegiatan membuat perjalanan antarmoda lebih mudah.",
-        "Memperlebar parkir kendaraan pribadi saja tidak memperkuat angkutan massal.",
         "Memisahkan halte dari kawasan permukiman justru mengurangi aksesibilitas.",
-        "Mengurangi konektivitas pejalan kaki membuat akses menuju stasiun semakin sulit."
+        "Mengurangi konektivitas pejalan kaki membuat akses menuju stasiun semakin sulit.",
+        "Stasiun dan simpul transit sebaiknya terintegrasi dengan pusat kegiatan serta akses pejalan kaki.",
+        "Koridor rel perlu terhubung dengan angkutan pengumpan agar jangkauan transit meluas.",
+        "Memperlebar parkir kendaraan pribadi saja tidak memperkuat angkutan massal."
       ],
       "correct": [
-        0,
-        1
+        2,
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator elemen tata ruang wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator elemen tata ruang wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Stasiun dan simpul transit sebaiknya terintegrasi dengan pusat kegiatan serta akses pejalan kaki.",
+        "Tepat. Koridor rel perlu terhubung dengan angkutan pengumpan agar jangkauan transit meluas.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator elemen tata ruang wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Jaringan transportasi rel dan pengumpan; B. Pusat kegiatan/simpul transit yang terintegrasi."
+      "explanation": "Jawaban benar: C dan D.\n\nC. Stasiun dan simpul transit sebaiknya terintegrasi dengan pusat kegiatan serta akses pejalan kaki.\nD. Koridor rel perlu terhubung dengan angkutan pengumpan agar jangkauan transit meluas."
     },
     {
       "id": 9,
@@ -875,24 +875,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Arus komuter dan distribusi barang antara Jakarta, Bogor, Depok, Tangerang, dan Bekasi sangat tinggi. Dua faktor yang paling menjelaskan kondisi tersebut adalah ...",
       "options": [
-        "Kebutuhan tenaga kerja, hunian, jasa, dan perdagangan yang saling melengkapi memicu arus.",
-        "Jaringan jalan, kereta, dan layanan angkutan menurunkan hambatan interaksi.",
         "Kesamaan fungsi semua kota tanpa pertukaran tidak otomatis memperkuat arus.",
         "Hambatan perjalanan yang sangat tinggi cenderung melemahkan interaksi.",
-        "Batas administrasi bukan faktor utama yang memperkuat arus fungsional."
+        "Kebutuhan tenaga kerja, hunian, jasa, dan perdagangan yang saling melengkapi memicu arus.",
+        "Batas administrasi bukan faktor utama yang memperkuat arus fungsional.",
+        "Jaringan jalan, kereta, dan layanan angkutan menurunkan hambatan interaksi."
       ],
       "correct": [
-        0,
-        1
+        2,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator wilayah fungsional (nodal). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator wilayah fungsional (nodal). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Kebutuhan tenaga kerja, hunian, jasa, dan perdagangan yang saling melengkapi memicu arus.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator wilayah fungsional (nodal). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Jaringan jalan, kereta, dan layanan angkutan menurunkan hambatan interaksi."
       ],
-      "explanation": "A. Saling melengkapi fungsi dan kebutuhan; B. Aksesibilitas/jaringan transportasi yang tinggi."
+      "explanation": "Jawaban benar: C dan E.\n\nC. Kebutuhan tenaga kerja, hunian, jasa, dan perdagangan yang saling melengkapi memicu arus.\nE. Jaringan jalan, kereta, dan layanan angkutan menurunkan hambatan interaksi."
     },
     {
       "id": 10,
@@ -901,26 +901,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Kawasan metropolitan memiliki pusat pekerjaan dan layanan di kota inti serta permukiman di sekitarnya. Dua faktor yang memperkuat pola nodal kawasan ini adalah ...",
+      "stem": "Kota inti menyediakan pekerjaan, sedangkan kota sekitarnya menyediakan hunian dan sebagian jasa pendukung. Dua kondisi yang membuat kawasan itu menjadi wilayah fungsional adalah ...",
       "options": [
-        "Kebutuhan tenaga kerja, hunian, jasa, dan perdagangan yang saling melengkapi memicu arus.",
-        "Jaringan jalan, kereta, dan layanan angkutan menurunkan hambatan interaksi.",
+        "Batas administrasi tidak dapat dianggap sebagai faktor utama yang memperkuat arus fungsional.",
         "Kesamaan fungsi semua kota tanpa pertukaran tidak otomatis memperkuat arus.",
         "Hambatan perjalanan yang sangat tinggi cenderung melemahkan interaksi.",
-        "Batas administrasi bukan faktor utama yang memperkuat arus fungsional."
+        "Jaringan jalan dan kereta yang mudah dijangkau memperbesar intensitas interaksi.",
+        "Perbedaan fungsi hunian, pekerjaan, dan jasa menciptakan kebutuhan perjalanan antarkota."
       ],
       "correct": [
-        0,
-        1
+        3,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator wilayah fungsional (nodal). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator wilayah fungsional (nodal). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator wilayah fungsional (nodal). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Jaringan jalan dan kereta yang mudah dijangkau memperbesar intensitas interaksi.",
+        "Tepat. Perbedaan fungsi hunian, pekerjaan, dan jasa menciptakan kebutuhan perjalanan antarkota."
       ],
-      "explanation": "A. Saling melengkapi fungsi dan kebutuhan; B. Aksesibilitas/jaringan transportasi yang tinggi."
+      "explanation": "Jawaban benar: D dan E.\n\nD. Jaringan jalan dan kereta yang mudah dijangkau memperbesar intensitas interaksi.\nE. Perbedaan fungsi hunian, pekerjaan, dan jasa menciptakan kebutuhan perjalanan antarkota."
     },
     {
       "id": 11,
@@ -933,22 +933,22 @@ window.GEOGRAFI_DATA = {
       "options": [
         "Vegetasi mangrove membantu meredam gelombang dan menahan sedimen.",
         "Habitat mangrove menjadi tempat mencari makan dan pembesaran berbagai biota.",
-        "Penebangan total menghilangkan perlindungan alami pesisir.",
         "Konservasi tidak berarti menutup semua akses masyarakat tanpa pengelolaan.",
-        "Reklamasi masif di area konservasi dapat merusak ekosistem yang hendak dilindungi."
+        "Reklamasi masif di area konservasi dapat merusak ekosistem yang hendak dilindungi.",
+        "Penebangan total menghilangkan perlindungan alami pesisir."
       ],
       "correct": [
         0,
         1
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Vegetasi mangrove membantu meredam gelombang dan menahan sedimen.",
+        "Tepat. Habitat mangrove menjadi tempat mencari makan dan pembesaran berbagai biota.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konservasi dan fungsi ruang pesisir. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konservasi dan fungsi ruang pesisir. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konservasi dan fungsi ruang pesisir. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Mengurangi energi gelombang dan abrasi; B. Menjaga habitat biota yang menopang perikanan."
+      "explanation": "Jawaban benar: A dan B.\n\nA. Vegetasi mangrove membantu meredam gelombang dan menahan sedimen.\nB. Habitat mangrove menjadi tempat mencari makan dan pembesaran berbagai biota."
     },
     {
       "id": 12,
@@ -957,26 +957,26 @@ window.GEOGRAFI_DATA = {
       "level": "C3",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Pemerintah daerah ingin memulihkan pantai yang terkikis sekaligus menjaga sumber penghidupan nelayan. Dua manfaat ekologis-sosial dari konservasi mangrove adalah ...",
+      "stem": "Masyarakat pesisir ingin memulihkan mangrove tanpa memutus mata pencaharian nelayan. Dua manfaat ekosistem yang paling relevan adalah ...",
       "options": [
-        "Vegetasi mangrove membantu meredam gelombang dan menahan sedimen.",
-        "Habitat mangrove menjadi tempat mencari makan dan pembesaran berbagai biota.",
+        "Ekosistem mangrove menyediakan habitat asuhan bagi biota yang mendukung perikanan.",
         "Penebangan total menghilangkan perlindungan alami pesisir.",
-        "Konservasi tidak berarti menutup semua akses masyarakat tanpa pengelolaan.",
+        "Vegetasi mangrove mengurangi energi gelombang sekaligus menangkap sedimen.",
+        "Konservasi belum tentu tidak berarti menutup semua akses masyarakat tanpa pengelolaan.",
         "Reklamasi masif di area konservasi dapat merusak ekosistem yang hendak dilindungi."
       ],
       "correct": [
         0,
-        1
+        2
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Ekosistem mangrove menyediakan habitat asuhan bagi biota yang mendukung perikanan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konservasi dan fungsi ruang pesisir. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Vegetasi mangrove mengurangi energi gelombang sekaligus menangkap sedimen.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konservasi dan fungsi ruang pesisir. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konservasi dan fungsi ruang pesisir. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Mengurangi energi gelombang dan abrasi; B. Menjaga habitat biota yang menopang perikanan."
+      "explanation": "Jawaban benar: A dan C.\n\nA. Ekosistem mangrove menyediakan habitat asuhan bagi biota yang mendukung perikanan.\nC. Vegetasi mangrove mengurangi energi gelombang sekaligus menangkap sedimen."
     },
     {
       "id": 13,
@@ -988,23 +988,23 @@ window.GEOGRAFI_DATA = {
       "stem": "Sebuah kota mengembangkan permukiman padat di daerah resapan dan membuang limbah ke sungai tanpa pengolahan. Dua skenario tersebut menunjukkan pelanggaran daya dukung karena ...",
       "options": [
         "Penutupan lahan resapan berlebihan meningkatkan limpasan dan melampaui kapasitas ekologis.",
-        "Pembuangan limbah melebihi kemampuan badan air untuk mengasimilasi pencemar.",
+        "Pembatasan intensitas pemanfaatan sesuai daya dukung merupakan bentuk kepatuhan.",
         "Menjaga ruang terbuka hijau dan resapan merupakan tindakan yang mendukung daya dukung.",
-        "Pengolahan limbah yang efektif menekan beban pencemaran.",
-        "Pembatasan intensitas pemanfaatan sesuai daya dukung merupakan bentuk kepatuhan."
+        "Pembuangan limbah melebihi kemampuan badan air untuk mengasimilasi pencemar.",
+        "Pengolahan limbah yang efektif menekan beban pencemaran."
       ],
       "correct": [
         0,
-        1
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Penutupan lahan resapan berlebihan meningkatkan limpasan dan melampaui kapasitas ekologis.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator prinsip daya dukung lingkungan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator prinsip daya dukung lingkungan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Pembuangan limbah melebihi kemampuan badan air untuk mengasimilasi pencemar.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator prinsip daya dukung lingkungan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Kawasan terbangun melampaui kapasitas resapan; B. Limbah melebihi kemampuan lingkungan mengasimilasi."
+      "explanation": "Jawaban benar: A dan D.\n\nA. Penutupan lahan resapan berlebihan meningkatkan limpasan dan melampaui kapasitas ekologis.\nD. Pembuangan limbah melebihi kemampuan badan air untuk mengasimilasi pencemar."
     },
     {
       "id": 14,
@@ -1013,26 +1013,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Wilayah wisata pegunungan mengalami pembangunan hotel dan pengambilan air tanah secara masif. Dua tanda pemanfaatan ruang telah melampaui daya dukung adalah ...",
+      "stem": "Pembangunan kawasan komersial menutup daerah resapan dan meningkatkan limbah ke sungai. Dua indikasi pelampauan daya dukung lingkungan adalah ...",
       "options": [
-        "Penutupan lahan resapan berlebihan meningkatkan limpasan dan melampaui kapasitas ekologis.",
-        "Pembuangan limbah melebihi kemampuan badan air untuk mengasimilasi pencemar.",
-        "Menjaga ruang terbuka hijau dan resapan merupakan tindakan yang mendukung daya dukung.",
+        "Beban pencemar yang melampaui kapasitas asimilasi menurunkan kualitas badan air.",
         "Pengolahan limbah yang efektif menekan beban pencemaran.",
-        "Pembatasan intensitas pemanfaatan sesuai daya dukung merupakan bentuk kepatuhan."
+        "Pembatasan intensitas pemanfaatan sesuai daya dukung merupakan bentuk kepatuhan.",
+        "Menjaga ruang terbuka hijau dan resapan merupakan tindakan yang mendukung daya dukung.",
+        "Perluasan permukaan kedap air mengurangi infiltrasi dan meningkatkan limpasan."
       ],
       "correct": [
         0,
-        1
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Beban pencemar yang melampaui kapasitas asimilasi menurunkan kualitas badan air.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator prinsip daya dukung lingkungan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator prinsip daya dukung lingkungan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator prinsip daya dukung lingkungan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Perluasan permukaan kedap air mengurangi infiltrasi dan meningkatkan limpasan."
       ],
-      "explanation": "A. Kawasan terbangun melampaui kapasitas resapan; B. Limbah melebihi kemampuan lingkungan mengasimilasi."
+      "explanation": "Jawaban benar: A dan E.\n\nA. Beban pencemar yang melampaui kapasitas asimilasi menurunkan kualitas badan air.\nE. Perluasan permukaan kedap air mengurangi infiltrasi dan meningkatkan limpasan."
     },
     {
       "id": 15,
@@ -1043,24 +1043,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Mengapa pemerintah melakukan regionalisasi formal dan fungsional? Dua tujuan utamanya adalah ...",
       "options": [
+        "Pewilayahan bukan bertujuan menghapus seluruh perbedaan lokal.",
         "Regionalisasi membuat informasi wilayah lebih terstruktur untuk dianalisis.",
         "Hasil pewilayahan membantu penentuan prioritas dan kebijakan pembangunan.",
-        "Pewilayahan bukan bertujuan menghapus seluruh perbedaan lokal.",
         "Regionalisasi tidak selalu mengubah batas administrasi resmi.",
         "Tujuannya bukan menyeragamkan semua kegiatan penduduk."
       ],
       "correct": [
-        0,
-        1
+        1,
+        2
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tujuan pewilayahan (regionalisasi). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Regionalisasi membuat informasi wilayah lebih terstruktur untuk dianalisis.",
+        "Tepat. Hasil pewilayahan membantu penentuan prioritas dan kebijakan pembangunan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tujuan pewilayahan (regionalisasi). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tujuan pewilayahan (regionalisasi). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Mengelompokkan ruang untuk memahami karakter dan permasalahan; B. Menjadi dasar perencanaan/pengelolaan pembangunan."
+      "explanation": "Jawaban benar: B dan C.\n\nB. Regionalisasi membuat informasi wilayah lebih terstruktur untuk dianalisis.\nC. Hasil pewilayahan membantu penentuan prioritas dan kebijakan pembangunan."
     },
     {
       "id": 16,
@@ -1069,26 +1069,26 @@ window.GEOGRAFI_DATA = {
       "level": "C2",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Dalam perencanaan pembangunan, apa dua manfaat utama membagi suatu negara menjadi beberapa wilayah berdasarkan ciri dan keterkaitannya?",
+      "stem": "Pemerintah membagi daerah menjadi beberapa zona perencanaan berdasarkan karakter dan hubungan antarlokasi. Dua manfaat utama proses tersebut adalah ...",
       "options": [
-        "Regionalisasi membuat informasi wilayah lebih terstruktur untuk dianalisis.",
-        "Hasil pewilayahan membantu penentuan prioritas dan kebijakan pembangunan.",
+        "Tujuannya tidak dapat dianggap sebagai menyeragamkan semua kegiatan penduduk.",
+        "Hasil regionalisasi membantu menetapkan prioritas program dan lokasi pembangunan.",
         "Pewilayahan bukan bertujuan menghapus seluruh perbedaan lokal.",
-        "Regionalisasi tidak selalu mengubah batas administrasi resmi.",
-        "Tujuannya bukan menyeragamkan semua kegiatan penduduk."
+        "Regionalisasi menyusun informasi keruangan agar karakter dan masalah antardaerah mudah dibandingkan.",
+        "Regionalisasi belum tentu tidak selalu mengubah batas administrasi resmi."
       ],
       "correct": [
-        0,
-        1
+        1,
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tujuan pewilayahan (regionalisasi). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Hasil regionalisasi membantu menetapkan prioritas program dan lokasi pembangunan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tujuan pewilayahan (regionalisasi). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Regionalisasi menyusun informasi keruangan agar karakter dan masalah antardaerah mudah dibandingkan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tujuan pewilayahan (regionalisasi). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Mengelompokkan ruang untuk memahami karakter dan permasalahan; B. Menjadi dasar perencanaan/pengelolaan pembangunan."
+      "explanation": "Jawaban benar: B dan D.\n\nB. Hasil regionalisasi membantu menetapkan prioritas program dan lokasi pembangunan.\nD. Regionalisasi menyusun informasi keruangan agar karakter dan masalah antardaerah mudah dibandingkan."
     },
     {
       "id": 17,
@@ -1099,24 +1099,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Kota A mengolah bahan baku yang dihasilkan Kota B. Dua bentuk keterkaitan fungsional yang paling jelas adalah ...",
       "options": [
-        "Wilayah pemasok mengirim bahan baku ke kota industri sebagai bentuk keterkaitan produksi.",
-        "Produk jadi bergerak ke pasar dan konsumen melalui jaringan distribusi.",
-        "Isolasi transportasi menghambat hubungan fungsional.",
         "Keseragaman kegiatan tanpa pertukaran bukan bentuk arus fungsional utama.",
-        "Hubungan yang hanya administratif tidak menjelaskan pertukaran produksi."
+        "Wilayah pemasok mengirim bahan baku ke kota industri sebagai bentuk keterkaitan produksi.",
+        "Hubungan yang hanya administratif tidak menjelaskan pertukaran produksi.",
+        "Isolasi transportasi menghambat hubungan fungsional.",
+        "Produk jadi bergerak ke pasar dan konsumen melalui jaringan distribusi."
       ],
       "correct": [
-        0,
-        1
+        1,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator keterkaitan wilayah fungsional. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Wilayah pemasok mengirim bahan baku ke kota industri sebagai bentuk keterkaitan produksi.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator keterkaitan wilayah fungsional. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator keterkaitan wilayah fungsional. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Produk jadi bergerak ke pasar dan konsumen melalui jaringan distribusi."
       ],
-      "explanation": "A. Aliran bahan baku dari wilayah pemasok; B. Aliran barang jadi/jasa dan kegiatan distribusi."
+      "explanation": "Jawaban benar: B dan E.\n\nB. Wilayah pemasok mengirim bahan baku ke kota industri sebagai bentuk keterkaitan produksi.\nE. Produk jadi bergerak ke pasar dan konsumen melalui jaringan distribusi."
     },
     {
       "id": 18,
@@ -1125,26 +1125,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Dua kota bertetangga memiliki spesialisasi berbeda, satu sebagai pemasok bahan baku dan lainnya sebagai sentra pengolahan. Arus apa yang menegaskan hubungan fungsional mereka?",
+      "stem": "Sebuah kota mengolah hasil perkebunan dari wilayah tetangganya dan memasok produk ke berbagai pasar. Dua arus yang menunjukkan keterkaitan fungsional adalah ...",
       "options": [
-        "Wilayah pemasok mengirim bahan baku ke kota industri sebagai bentuk keterkaitan produksi.",
-        "Produk jadi bergerak ke pasar dan konsumen melalui jaringan distribusi.",
         "Isolasi transportasi menghambat hubungan fungsional.",
         "Keseragaman kegiatan tanpa pertukaran bukan bentuk arus fungsional utama.",
+        "Barang hasil produksi disalurkan dari pusat pengolahan ke pasar dan konsumen.",
+        "Bahan mentah bergerak dari wilayah produksi menuju pusat pengolahan.",
         "Hubungan yang hanya administratif tidak menjelaskan pertukaran produksi."
       ],
       "correct": [
-        0,
-        1
+        2,
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator keterkaitan wilayah fungsional. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator keterkaitan wilayah fungsional. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Barang hasil produksi disalurkan dari pusat pengolahan ke pasar dan konsumen.",
+        "Tepat. Bahan mentah bergerak dari wilayah produksi menuju pusat pengolahan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator keterkaitan wilayah fungsional. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Aliran bahan baku dari wilayah pemasok; B. Aliran barang jadi/jasa dan kegiatan distribusi."
+      "explanation": "Jawaban benar: C dan D.\n\nC. Barang hasil produksi disalurkan dari pusat pengolahan ke pasar dan konsumen.\nD. Bahan mentah bergerak dari wilayah produksi menuju pusat pengolahan."
     },
     {
       "id": 19,
@@ -1155,24 +1155,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Pemerintah mengusulkan perkebunan sawit skala besar di Papua. Sebelum menyetujui investasi, dua pertimbangan paling krusial adalah ...",
       "options": [
-        "Nilai tambah dan biaya logistik menentukan manfaat ekonomi riil bagi wilayah.",
-        "Hak ulayat, persetujuan, dan budaya masyarakat adat merupakan pertimbangan sosial-budaya krusial.",
+        "Mengejar luas lahan tanpa kajian kesesuaian meningkatkan risiko kerusakan.",
         "Keputusan hanya berdasarkan potensi ekspor mengabaikan biaya sosial dan ekologis.",
+        "Nilai tambah dan biaya logistik menentukan manfaat ekonomi riil bagi wilayah.",
         "Mengabaikan konsultasi masyarakat berisiko memicu konflik tenurial.",
-        "Mengejar luas lahan tanpa kajian kesesuaian meningkatkan risiko kerusakan."
+        "Hak ulayat, persetujuan, dan budaya masyarakat adat merupakan pertimbangan sosial-budaya krusial."
       ],
       "correct": [
-        0,
-        1
+        2,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator perencanaan pengembangan wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator perencanaan pengembangan wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Nilai tambah dan biaya logistik menentukan manfaat ekonomi riil bagi wilayah.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator perencanaan pengembangan wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Hak ulayat, persetujuan, dan budaya masyarakat adat merupakan pertimbangan sosial-budaya krusial."
       ],
-      "explanation": "A. Mengkaji dampak ekonomi lokal dan kelayakan logistik; B. Memastikan hak tanah serta konsultasi masyarakat adat."
+      "explanation": "Jawaban benar: C dan E.\n\nC. Nilai tambah dan biaya logistik menentukan manfaat ekonomi riil bagi wilayah.\nE. Hak ulayat, persetujuan, dan budaya masyarakat adat merupakan pertimbangan sosial-budaya krusial."
     },
     {
       "id": 20,
@@ -1181,26 +1181,26 @@ window.GEOGRAFI_DATA = {
       "level": "C5",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Investor menjanjikan ekspor dan lapangan kerja dari perkebunan besar. Agar keputusan pembangunan wilayah adil dan berkelanjutan, dua aspek yang harus dievaluasi adalah ...",
+      "stem": "Sebelum membangun perkebunan skala besar pada wilayah adat, pemerintah perlu menguji kelayakan ekonomi sekaligus penerimaan sosial. Dua pertimbangan utamanya adalah ...",
       "options": [
-        "Nilai tambah dan biaya logistik menentukan manfaat ekonomi riil bagi wilayah.",
-        "Hak ulayat, persetujuan, dan budaya masyarakat adat merupakan pertimbangan sosial-budaya krusial.",
-        "Keputusan hanya berdasarkan potensi ekspor mengabaikan biaya sosial dan ekologis.",
         "Mengabaikan konsultasi masyarakat berisiko memicu konflik tenurial.",
-        "Mengejar luas lahan tanpa kajian kesesuaian meningkatkan risiko kerusakan."
+        "Mengejar luas lahan tanpa kajian kesesuaian meningkatkan risiko kerusakan.",
+        "Keputusan hanya berdasarkan potensi ekspor mengabaikan biaya sosial dan ekologis.",
+        "Pengakuan hak ulayat serta konsultasi bermakna harus dilakukan sebelum keputusan pemanfaatan lahan.",
+        "Manfaat ekonomi investasi perlu dinilai dari nilai tambah lokal, biaya logistik, dan keterkaitan usaha."
       ],
       "correct": [
-        0,
-        1
+        3,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator perencanaan pengembangan wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator perencanaan pengembangan wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator perencanaan pengembangan wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Pengakuan hak ulayat serta konsultasi bermakna harus dilakukan sebelum keputusan pemanfaatan lahan.",
+        "Tepat. Manfaat ekonomi investasi perlu dinilai dari nilai tambah lokal, biaya logistik, dan keterkaitan usaha."
       ],
-      "explanation": "A. Mengkaji dampak ekonomi lokal dan kelayakan logistik; B. Memastikan hak tanah serta konsultasi masyarakat adat."
+      "explanation": "Jawaban benar: D dan E.\n\nD. Pengakuan hak ulayat serta konsultasi bermakna harus dilakukan sebelum keputusan pemanfaatan lahan.\nE. Manfaat ekonomi investasi perlu dinilai dari nilai tambah lokal, biaya logistik, dan keterkaitan usaha."
     },
     {
       "id": 21,
@@ -1222,13 +1222,13 @@ window.GEOGRAFI_DATA = {
         1
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Struktur dan pola ruang merupakan unsur utama konsep tata ruang.",
+        "Tepat. Wilayah dikenali dari kesamaan karakter atau keterkaitan fungsional.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep tata ruang dan wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep tata ruang dan wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep tata ruang dan wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Tata ruang menjelaskan susunan struktur dan pola ruang; B. Wilayah merupakan satuan geografis dengan karakter/keterkaitan tertentu."
+      "explanation": "Jawaban benar: A dan B.\n\nA. Struktur dan pola ruang merupakan unsur utama konsep tata ruang.\nB. Wilayah dikenali dari kesamaan karakter atau keterkaitan fungsional."
     },
     {
       "id": 22,
@@ -1237,26 +1237,26 @@ window.GEOGRAFI_DATA = {
       "level": "C2",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Dalam dokumen perencanaan, bagaimana membedakan istilah wilayah dengan tata ruang? Pilih dua penjelasan yang tepat.",
+      "stem": "Dokumen rencana ruang suatu daerah menyajikan jaringan pusat kegiatan dan zona lindung, sedangkan analisis wilayah menjelaskan karakter area. Dua pernyataan yang membedakan konsepnya adalah ...",
       "options": [
-        "Struktur dan pola ruang merupakan unsur utama konsep tata ruang.",
-        "Wilayah dikenali dari kesamaan karakter atau keterkaitan fungsional.",
+        "Wilayah merupakan satuan geografis yang dibedakan oleh kesamaan ciri atau hubungan fungsional.",
+        "Wilayah selalu harus sama dengan batas kabupaten/kota.",
+        "Tata ruang mengatur susunan struktur ruang dan pola pemanfaatan ruang.",
         "Wilayah dan tata ruang memiliki arti identik sehingga tidak dapat dibedakan.",
-        "Tata ruang hanya membahas bangunan, bukan jaringan dan kawasan.",
-        "Wilayah selalu harus sama dengan batas kabupaten/kota."
+        "Tata ruang hanya membahas bangunan, bukan jaringan dan kawasan."
       ],
       "correct": [
         0,
-        1
+        2
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Wilayah merupakan satuan geografis yang dibedakan oleh kesamaan ciri atau hubungan fungsional.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep tata ruang dan wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Tata ruang mengatur susunan struktur ruang dan pola pemanfaatan ruang.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep tata ruang dan wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep tata ruang dan wilayah. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Tata ruang menjelaskan susunan struktur dan pola ruang; B. Wilayah merupakan satuan geografis dengan karakter/keterkaitan tertentu."
+      "explanation": "Jawaban benar: A dan C.\n\nA. Wilayah merupakan satuan geografis yang dibedakan oleh kesamaan ciri atau hubungan fungsional.\nC. Tata ruang mengatur susunan struktur ruang dan pola pemanfaatan ruang."
     },
     {
       "id": 23,
@@ -1268,23 +1268,23 @@ window.GEOGRAFI_DATA = {
       "stem": "Hulu sungai ditetapkan sebagai kawasan konservasi, sedangkan hilir menjadi sentra pertanian. Dua prinsip penataan ruang yang tampak adalah ...",
       "options": [
         "DAS merupakan satu kesatuan sehingga keputusan hulu berpengaruh pada hilir.",
-        "Kawasan lindung dan pertanian perlu diatur seimbang agar fungsi ekologis dan ekonomi berkelanjutan.",
-        "Mengabaikan hubungan hulu-hilir memicu konflik penggunaan air.",
         "Mendorong pertanian melampaui ketersediaan air bertentangan dengan keberlanjutan.",
-        "Menempatkan seluruh ruang sebagai kawasan industri tidak mencerminkan keseimbangan."
+        "Menempatkan seluruh ruang sebagai kawasan industri tidak mencerminkan keseimbangan.",
+        "Kawasan lindung dan pertanian perlu diatur seimbang agar fungsi ekologis dan ekonomi berkelanjutan.",
+        "Mengabaikan hubungan hulu-hilir memicu konflik penggunaan air."
       ],
       "correct": [
         0,
-        1
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. DAS merupakan satu kesatuan sehingga keputusan hulu berpengaruh pada hilir.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator prinsip penataan ruang. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator prinsip penataan ruang. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Kawasan lindung dan pertanian perlu diatur seimbang agar fungsi ekologis dan ekonomi berkelanjutan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator prinsip penataan ruang. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Keterpaduan pengelolaan hulu dan hilir; B. Keberlanjutan serta keseimbangan fungsi lindung dan budi daya."
+      "explanation": "Jawaban benar: A dan D.\n\nA. DAS merupakan satu kesatuan sehingga keputusan hulu berpengaruh pada hilir.\nD. Kawasan lindung dan pertanian perlu diatur seimbang agar fungsi ekologis dan ekonomi berkelanjutan."
     },
     {
       "id": 24,
@@ -1293,26 +1293,26 @@ window.GEOGRAFI_DATA = {
       "level": "C3",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Rencana tata ruang satu DAS menggabungkan perlindungan hulu dan budidaya pertanian hilir. Prinsip apa yang perlu menjadi dasar pengaturan tersebut?",
+      "stem": "Pengelolaan satu daerah aliran sungai mencakup rehabilitasi hulu dan pertanian di hilir. Dua prinsip penataan ruang yang perlu dijalankan adalah ...",
       "options": [
-        "DAS merupakan satu kesatuan sehingga keputusan hulu berpengaruh pada hilir.",
-        "Kawasan lindung dan pertanian perlu diatur seimbang agar fungsi ekologis dan ekonomi berkelanjutan.",
+        "Kawasan lindung dan budi daya harus diatur seimbang untuk menjaga keberlanjutan.",
         "Mengabaikan hubungan hulu-hilir memicu konflik penggunaan air.",
         "Mendorong pertanian melampaui ketersediaan air bertentangan dengan keberlanjutan.",
-        "Menempatkan seluruh ruang sebagai kawasan industri tidak mencerminkan keseimbangan."
+        "Menempatkan seluruh ruang sebagai kawasan industri tidak mencerminkan keseimbangan.",
+        "Perencanaan daerah aliran sungai membutuhkan koordinasi pengelolaan dari hulu hingga hilir."
       ],
       "correct": [
         0,
-        1
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Kawasan lindung dan budi daya harus diatur seimbang untuk menjaga keberlanjutan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator prinsip penataan ruang. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator prinsip penataan ruang. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator prinsip penataan ruang. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Perencanaan daerah aliran sungai membutuhkan koordinasi pengelolaan dari hulu hingga hilir."
       ],
-      "explanation": "A. Keterpaduan pengelolaan hulu dan hilir; B. Keberlanjutan serta keseimbangan fungsi lindung dan budi daya."
+      "explanation": "Jawaban benar: A dan E.\n\nA. Kawasan lindung dan budi daya harus diatur seimbang untuk menjaga keberlanjutan.\nE. Perencanaan daerah aliran sungai membutuhkan koordinasi pengelolaan dari hulu hingga hilir."
     },
     {
       "id": 25,
@@ -1323,24 +1323,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Pulau terpencil mulai memasok hasil laut ke kota pelabuhan dan menerima layanan pendidikan dari kota tersebut. Dua aktivitas yang menunjukkan perubahan menuju wilayah fungsional adalah ...",
       "options": [
+        "Batas administrasi saja tidak membentuk interaksi fungsional.",
         "Pertukaran komoditas rutin menandakan hubungan ekonomi antarlokasi.",
         "Konektivitas transportasi membuat pulau terhubung dengan pusat pelayanan.",
         "Kesamaan bahasa tanpa arus hubungan tetap menunjukkan ciri formal.",
-        "Isolasi yang dipertahankan tidak membentuk pola nodal baru.",
-        "Batas administrasi saja tidak membentuk interaksi fungsional."
+        "Isolasi yang dipertahankan tidak membentuk pola nodal baru."
       ],
       "correct": [
-        0,
-        1
+        1,
+        2
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dinamika wilayah formal ke fungsional. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Pertukaran komoditas rutin menandakan hubungan ekonomi antarlokasi.",
+        "Tepat. Konektivitas transportasi membuat pulau terhubung dengan pusat pelayanan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dinamika wilayah formal ke fungsional. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dinamika wilayah formal ke fungsional. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Perdagangan rutin dengan pusat pasar; B. Jaringan transportasi dan pelayanan yang menciptakan arus manusia/barang."
+      "explanation": "Jawaban benar: B dan C.\n\nB. Pertukaran komoditas rutin menandakan hubungan ekonomi antarlokasi.\nC. Konektivitas transportasi membuat pulau terhubung dengan pusat pelayanan."
     },
     {
       "id": 26,
@@ -1349,26 +1349,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Wilayah yang awalnya homogen dan terisolasi mulai terhubung ke pusat kota. Perubahan apa yang paling kuat menandai terbentuknya hubungan fungsional?",
+      "stem": "Pulau yang semula relatif terisolasi mulai terhubung dengan pasar kabupaten. Dua perubahan yang dapat membentuk wilayah fungsional adalah ...",
       "options": [
-        "Pertukaran komoditas rutin menandakan hubungan ekonomi antarlokasi.",
-        "Konektivitas transportasi membuat pulau terhubung dengan pusat pelayanan.",
-        "Kesamaan bahasa tanpa arus hubungan tetap menunjukkan ciri formal.",
-        "Isolasi yang dipertahankan tidak membentuk pola nodal baru.",
-        "Batas administrasi saja tidak membentuk interaksi fungsional."
+        "Isolasi yang dipertahankan belum tentu tidak membentuk pola nodal baru.",
+        "Transportasi dan layanan yang terhubung menciptakan pergerakan manusia, barang, serta informasi.",
+        "Batas administrasi saja tidak membentuk interaksi fungsional.",
+        "Perdagangan berkala dengan pusat pasar membentuk arus barang dan interaksi antartempat.",
+        "Kesamaan bahasa tanpa arus hubungan tetap menunjukkan ciri formal."
       ],
       "correct": [
-        0,
-        1
+        1,
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dinamika wilayah formal ke fungsional. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Transportasi dan layanan yang terhubung menciptakan pergerakan manusia, barang, serta informasi.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dinamika wilayah formal ke fungsional. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Perdagangan berkala dengan pusat pasar membentuk arus barang dan interaksi antartempat.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dinamika wilayah formal ke fungsional. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Perdagangan rutin dengan pusat pasar; B. Jaringan transportasi dan pelayanan yang menciptakan arus manusia/barang."
+      "explanation": "Jawaban benar: B dan D.\n\nB. Transportasi dan layanan yang terhubung menciptakan pergerakan manusia, barang, serta informasi.\nD. Perdagangan berkala dengan pusat pasar membentuk arus barang dan interaksi antartempat."
     },
     {
       "id": 27,
@@ -1377,25 +1377,29 @@ window.GEOGRAFI_DATA = {
       "level": "C3",
       "type": "single",
       "typeLabel": "Pilih 1 jawaban",
-      "stem": "Sebuah kota tumbuh memanjang mengikuti jalan lingkar dan muncul pusat perdagangan baru di simpang utama. Dua faktor yang paling mungkin mendorong perubahan pola ruang tersebut adalah ...",
+      "stem": "Perhatikan tiga diagram model struktur ruang kota (I, II, dan III). Model manakah yang menggambarkan Teori Sektoral Homer Hoyt?",
       "options": [
-        "Peningkatan aksesibilitas transportasi dan investasi yang mengubah fungsi lahan",
-        "Pergantian musim dan perubahan warna bangunan",
-        "Perubahan nama jalan dan penyelenggaraan festival tahunan",
-        "Rotasi bumi dan arah angin muson",
-        "Perubahan bahasa penduduk dan bentuk lambang kota"
+        "Model III saja",
+        "Model I dan III",
+        "Model II saja",
+        "Model II dan III",
+        "Model I saja"
       ],
       "correct": [
-        0
+        2
       ],
       "reasons": [
-        "Kombinasi aksesibilitas dan perubahan penggunaan lahan merupakan penyebab spasial yang relevan.",
-        "Musim dan warna bangunan tidak menjelaskan perubahan struktur tata ruang kota dalam konteks ini.",
-        "Nama jalan dan festival bukan faktor pokok perubahan pola penggunaan ruang.",
-        "Rotasi bumi dan angin muson merupakan fenomena alam, bukan pemicu utama perubahan pola ruang kota pada skenario ini.",
-        "Bahasa dan lambang kota tidak langsung mengubah distribusi fungsi ruang."
+        "Belum tepat. Nama jalan dan festival bukan faktor pokok perubahan pola penggunaan ruang.",
+        "Belum tepat. Rotasi bumi dan angin muson merupakan fenomena alam, bukan pemicu utama perubahan pola ruang kota pada skenario ini.",
+        "Tepat. Model II saja",
+        "Belum tepat. Bahasa dan lambang kota tidak langsung mengubah distribusi fungsi ruang.",
+        "Belum tepat. Kombinasi aksesibilitas dan perubahan penggunaan lahan merupakan penyebab spasial yang relevan."
       ],
-      "explanation": "A. Kombinasi peningkatan aksesibilitas transportasi dan investasi/perubahan fungsi lahan."
+      "explanation": "Jawaban benar: C.\n\nModel II adalah Teori Sektoral Hoyt. Teori ini menggambarkan perkembangan kota dalam irisan atau sektor yang memanjang dari pusat kota, sering mengikuti koridor transportasi.",
+      "visual": {
+        "type": "urban-models",
+        "caption": "Tiga pola ideal struktur ruang kota. Identifikasi bentuk zonasi berdasarkan susunan lingkaran, sektor, dan beberapa pusat kegiatan."
+      }
     },
     {
       "id": 28,
@@ -1404,25 +1408,29 @@ window.GEOGRAFI_DATA = {
       "level": "C3",
       "type": "single",
       "typeLabel": "Pilih 1 jawaban",
-      "stem": "Pola kota berubah dari kompak menjadi koridor-koridor baru setelah terminal dan kawasan industri dibangun. Dua faktor penyebab yang tepat adalah ...",
+      "stem": "Perhatikan diagram Teori Sektoral Hoyt. Nomor 5 menunjukkan zona penggunaan lahan yang mana?",
       "options": [
-        "Peningkatan aksesibilitas transportasi dan investasi yang mengubah fungsi lahan",
-        "Pergantian musim dan perubahan warna bangunan",
-        "Perubahan nama jalan dan penyelenggaraan festival tahunan",
-        "Rotasi bumi dan arah angin muson",
-        "Perubahan bahasa penduduk dan bentuk lambang kota"
+        "Kawasan pusat bisnis (CBD)",
+        "Perdagangan grosir dan industri ringan",
+        "Permukiman kelas bawah",
+        "Permukiman kelas menengah",
+        "Permukiman kelas atas"
       ],
       "correct": [
-        0
+        4
       ],
       "reasons": [
-        "Kombinasi aksesibilitas dan perubahan penggunaan lahan merupakan penyebab spasial yang relevan.",
-        "Musim dan warna bangunan tidak menjelaskan perubahan struktur tata ruang kota dalam konteks ini.",
-        "Nama jalan dan festival bukan faktor pokok perubahan pola penggunaan ruang.",
-        "Rotasi bumi dan angin muson merupakan fenomena alam, bukan pemicu utama perubahan pola ruang kota pada skenario ini.",
-        "Bahasa dan lambang kota tidak langsung mengubah distribusi fungsi ruang."
+        "Belum tepat. Kombinasi aksesibilitas dan perubahan penggunaan lahan merupakan penyebab spasial yang relevan.",
+        "Belum tepat. Musim dan warna bangunan tidak menjelaskan perubahan struktur tata ruang kota dalam konteks ini.",
+        "Belum tepat. Nama jalan dan festival bukan faktor pokok perubahan pola penggunaan ruang.",
+        "Belum tepat. Rotasi bumi dan angin muson merupakan fenomena alam, bukan pemicu utama perubahan pola ruang kota pada skenario ini.",
+        "Tepat. Permukiman kelas atas"
       ],
-      "explanation": "A. Kombinasi peningkatan aksesibilitas transportasi dan investasi/perubahan fungsi lahan."
+      "explanation": "Jawaban benar: E.\n\nNomor 5 menunjukkan permukiman kelas atas. Dalam model Hoyt, kawasan ini berkembang sebagai sektor yang relatif jauh dari industri berat dan memiliki kualitas lingkungan lebih baik.",
+      "visual": {
+        "type": "sectoral-zones",
+        "caption": "Diagram sektoral bernomor: 1 CBD, 2 perdagangan grosir/industri ringan, 3 permukiman kelas bawah, 4 kelas menengah, dan 5 kelas atas."
+      }
     },
     {
       "id": 29,
@@ -1433,24 +1441,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Kota metropolitan ingin menyusun RTRW berbasis smart city. Dua pertimbangan spasial yang paling sesuai dengan pembangunan berkelanjutan adalah ...",
       "options": [
-        "Integrasi angkutan umum, jalur pejalan kaki, dan sepeda menurunkan ketergantungan kendaraan pribadi.",
-        "Ruang hijau dan peta risiko mendukung adaptasi iklim serta pengurangan risiko bencana.",
-        "Memasang CCTV tanpa tujuan tata ruang tidak otomatis menjadikan kota berkelanjutan.",
         "Memusatkan layanan digital hanya di kawasan kaya memperlebar kesenjangan.",
-        "Menghapus ruang terbuka untuk pusat data fisik dapat mengurangi daya dukung."
+        "Integrasi angkutan umum, jalur pejalan kaki, dan sepeda menurunkan ketergantungan kendaraan pribadi.",
+        "Menghapus ruang terbuka untuk pusat data fisik dapat mengurangi daya dukung.",
+        "Memasang CCTV tanpa tujuan tata ruang tidak otomatis menjadikan kota berkelanjutan.",
+        "Ruang hijau dan peta risiko mendukung adaptasi iklim serta pengurangan risiko bencana."
       ],
       "correct": [
-        0,
-        1
+        1,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator pembangunan berkelanjutan & smart city. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Integrasi angkutan umum, jalur pejalan kaki, dan sepeda menurunkan ketergantungan kendaraan pribadi.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator pembangunan berkelanjutan & smart city. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator pembangunan berkelanjutan & smart city. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Ruang hijau dan peta risiko mendukung adaptasi iklim serta pengurangan risiko bencana."
       ],
-      "explanation": "A. Mengintegrasikan transportasi massal rendah emisi dan akses pejalan kaki; B. Menjaga ruang hijau serta ketahanan bencana dengan data spasial."
+      "explanation": "Jawaban benar: B dan E.\n\nB. Integrasi angkutan umum, jalur pejalan kaki, dan sepeda menurunkan ketergantungan kendaraan pribadi.\nE. Ruang hijau dan peta risiko mendukung adaptasi iklim serta pengurangan risiko bencana."
     },
     {
       "id": 30,
@@ -1459,26 +1467,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Rencana kota cerdas akan menggunakan sensor banjir dan data mobilitas. Dua strategi tata ruang yang membuatnya berkelanjutan adalah ...",
+      "stem": "Kota ingin menerapkan smart city tanpa mengorbankan kualitas lingkungan dan keselamatan penduduk. Dua keputusan spasial yang paling mendukung tujuan itu adalah ...",
       "options": [
-        "Integrasi angkutan umum, jalur pejalan kaki, dan sepeda menurunkan ketergantungan kendaraan pribadi.",
-        "Ruang hijau dan peta risiko mendukung adaptasi iklim serta pengurangan risiko bencana.",
         "Memasang CCTV tanpa tujuan tata ruang tidak otomatis menjadikan kota berkelanjutan.",
         "Memusatkan layanan digital hanya di kawasan kaya memperlebar kesenjangan.",
+        "Ruang hijau, jalur evakuasi, dan data risiko perlu dipertimbangkan dalam keputusan lokasi.",
+        "Rencana kota perlu mengutamakan angkutan umum rendah emisi dan jaringan pejalan kaki yang aman.",
         "Menghapus ruang terbuka untuk pusat data fisik dapat mengurangi daya dukung."
       ],
       "correct": [
-        0,
-        1
+        2,
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator pembangunan berkelanjutan & smart city. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator pembangunan berkelanjutan & smart city. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Ruang hijau, jalur evakuasi, dan data risiko perlu dipertimbangkan dalam keputusan lokasi.",
+        "Tepat. Rencana kota perlu mengutamakan angkutan umum rendah emisi dan jaringan pejalan kaki yang aman.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator pembangunan berkelanjutan & smart city. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Mengintegrasikan transportasi massal rendah emisi dan akses pejalan kaki; B. Menjaga ruang hijau serta ketahanan bencana dengan data spasial."
+      "explanation": "Jawaban benar: C dan D.\n\nC. Ruang hijau, jalur evakuasi, dan data risiko perlu dipertimbangkan dalam keputusan lokasi.\nD. Rencana kota perlu mengutamakan angkutan umum rendah emisi dan jaringan pejalan kaki yang aman."
     },
     {
       "id": 31,
@@ -1489,23 +1497,36 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Kota A berpenduduk 200.000 jiwa dan Kota B 100.000 jiwa. Jarak keduanya 10 km. Dengan I = (P1 × P2)/d², nilai interaksi adalah ...",
       "options": [
-        "100.000.000",
         "200.000.000",
         "500.000.000",
         "1.000.000.000",
-        "2.000.000.000"
+        "2.000.000.000",
+        "100.000.000"
       ],
       "correct": [
-        1
+        0
       ],
       "reasons": [
-        "Tidak sesuai hasil perhitungan.",
-        "I = (200.000 × 100.000) / 10² = 200.000.000.",
-        "Tidak sesuai hasil perhitungan.",
-        "Tidak sesuai hasil perhitungan.",
-        "Tidak sesuai hasil perhitungan."
+        "Tepat. 200.000.000",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan."
       ],
-      "explanation": "I = (200.000 × 100.000) / 10² = 200.000.000."
+      "explanation": "Jawaban benar: A.\n\nI = (200.000 × 100.000) / 10² = 200.000.000.",
+      "visual": {
+        "type": "gravity",
+        "caption": "Diagram interaksi dua kota. Besar lingkaran menggambarkan jumlah penduduk, sedangkan jarak antarpusat kota menjadi faktor pelemah interaksi.",
+        "cityA": {
+          "name": "Kota A",
+          "population": 200000
+        },
+        "cityB": {
+          "name": "Kota B",
+          "population": 100000
+        },
+        "distanceKm": 10
+      }
     },
     {
       "id": 32,
@@ -1517,22 +1538,35 @@ window.GEOGRAFI_DATA = {
       "stem": "Dua kota memiliki populasi masing-masing 300.000 dan 200.000 jiwa dengan jarak 20 km. Berdasarkan model gravitasi I = (P1 × P2)/d², berapa nilai I?",
       "options": [
         "75.000.000",
-        "100.000.000",
         "150.000.000",
+        "100.000.000",
         "300.000.000",
         "600.000.000"
       ],
       "correct": [
-        2
+        1
       ],
       "reasons": [
-        "Tidak sesuai hasil perhitungan.",
-        "Tidak sesuai hasil perhitungan.",
-        "I = (300.000 × 200.000) / 20² = 150.000.000.",
-        "Tidak sesuai hasil perhitungan.",
-        "Tidak sesuai hasil perhitungan."
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Tepat. 150.000.000",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan."
       ],
-      "explanation": "I = (300.000 × 200.000) / 20² = 150.000.000."
+      "explanation": "Jawaban benar: B.\n\nI = (300.000 × 200.000) / 20² = 150.000.000.",
+      "visual": {
+        "type": "gravity",
+        "caption": "Diagram interaksi dua kota. Besar lingkaran menggambarkan jumlah penduduk, sedangkan jarak antarpusat kota menjadi faktor pelemah interaksi.",
+        "cityA": {
+          "name": "Kota A",
+          "population": 300000
+        },
+        "cityB": {
+          "name": "Kota B",
+          "population": 200000
+        },
+        "distanceKm": 20
+      }
     },
     {
       "id": 33,
@@ -1543,23 +1577,36 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Kota A berpenduduk 400.000 jiwa dan Kota B 100.000 jiwa, jarak keduanya 30 km. Titik henti dari Kota B dihitung dengan D/(1 + √(Pa/Pb)). Hasilnya adalah ...",
       "options": [
+        "22,5 km",
         "5 km",
         "7,5 km",
         "10 km",
-        "15 km",
-        "22,5 km"
+        "15 km"
       ],
       "correct": [
-        2
+        3
       ],
       "reasons": [
-        "Tidak sesuai hasil rumus.",
-        "Tidak sesuai hasil rumus.",
-        "d = 30/(1 + √(400.000/100.000)) = 30/(1+2) = 10 km.",
-        "Tidak sesuai hasil rumus.",
-        "Tidak sesuai hasil rumus."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori titik henti (breaking point). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori titik henti (breaking point). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori titik henti (breaking point). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. 10 km",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori titik henti (breaking point). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "d = 30/(1 + √(400.000/100.000)) = 30/(1+2) = 10 km."
+      "explanation": "Jawaban benar: D.\n\nd = 30/(1 + √(400.000/100.000)) = 30/(1+2) = 10 km.",
+      "visual": {
+        "type": "breaking-point",
+        "caption": "Skema dua kota dan lokasi titik henti. Titik henti dihitung dengan mempertimbangkan perbandingan populasi serta jarak antarkota.",
+        "cityA": {
+          "name": "Kota A/X",
+          "population": 400000
+        },
+        "cityB": {
+          "name": "Kota B",
+          "population": 100000
+        },
+        "distanceKm": 30
+      }
     },
     {
       "id": 34,
@@ -1570,23 +1617,36 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Kota X berpenduduk 900.000 jiwa dan Kota Y 100.000 jiwa, jarak antarkota 40 km. Berapa jarak titik henti dari Kota Y yang lebih kecil?",
       "options": [
+        "16 km",
+        "32 km",
         "4 km",
         "8 km",
-        "10 km",
-        "16 km",
-        "32 km"
+        "10 km"
       ],
       "correct": [
-        2
+        4
       ],
       "reasons": [
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "d = 40/(1 + √(900.000/100.000)) = 40/(1+3) = 10 km.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Tepat. 10 km"
       ],
-      "explanation": "d = 40/(1 + √(900.000/100.000)) = 40/(1+3) = 10 km."
+      "explanation": "Jawaban benar: E.\n\nd = 40/(1 + √(900.000/100.000)) = 40/(1+3) = 10 km.",
+      "visual": {
+        "type": "breaking-point",
+        "caption": "Skema dua kota dan lokasi titik henti. Titik henti dihitung dengan mempertimbangkan perbandingan populasi serta jarak antarkota.",
+        "cityA": {
+          "name": "Kota A/X",
+          "population": 900000
+        },
+        "cityB": {
+          "name": "Kota Y",
+          "population": 100000
+        },
+        "distanceKm": 40
+      }
     },
     {
       "id": 35,
@@ -1597,23 +1657,23 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Kota berpenduduk 60.000 jiwa memiliki standar satu pusat layanan untuk setiap 20.000 jiwa. Perkiraan kebutuhan unit layanan adalah ...",
       "options": [
-        "1 unit",
-        "2 unit",
         "3 unit",
+        "2 unit",
         "4 unit",
-        "5 unit"
+        "5 unit",
+        "1 unit"
       ],
       "correct": [
-        2
+        0
       ],
       "reasons": [
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "60.000 / 20.000 = 3 unit layanan.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
+        "Tepat. 3 unit",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
       ],
-      "explanation": "60.000 / 20.000 = 3 unit layanan."
+      "explanation": "Jawaban benar: A.\n\n60.000 / 20.000 = 3 unit layanan."
     },
     {
       "id": 36,
@@ -1625,22 +1685,22 @@ window.GEOGRAFI_DATA = {
       "stem": "Sebuah kota berpenduduk 90.000 jiwa menggunakan standar 30.000 jiwa per unit fasilitas. Berapa unit layanan yang dibutuhkan?",
       "options": [
         "1 unit",
-        "2 unit",
         "3 unit",
+        "2 unit",
         "4 unit",
         "6 unit"
       ],
       "correct": [
-        2
+        1
       ],
       "reasons": [
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "90.000 / 30.000 = 3 unit layanan.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Tepat. 3 unit",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
       ],
-      "explanation": "90.000 / 30.000 = 3 unit layanan."
+      "explanation": "Jawaban benar: B.\n\n90.000 / 30.000 = 3 unit layanan."
     },
     {
       "id": 37,
@@ -1651,24 +1711,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Ekonomi daerah tumbuh, tetapi lowongan kerja tidak bertambah dan lulusan perguruan tinggi banyak menganggur. Dua kebijakan strategis yang paling tepat adalah ...",
       "options": [
-        "Keterkaitan pendidikan dengan industri mengurangi kesenjangan kompetensi.",
-        "Pelatihan ulang membantu pekerja menyesuaikan diri dengan perubahan teknologi.",
+        "Melarang teknologi bukan strategi peningkatan daya saing tenaga kerja.",
         "Mengurangi akses pendidikan tidak meningkatkan kualitas SDM.",
+        "Keterkaitan pendidikan dengan industri mengurangi kesenjangan kompetensi.",
         "Mengandalkan pertumbuhan output tanpa penciptaan pekerjaan tidak menjawab jobless growth.",
-        "Melarang teknologi bukan strategi peningkatan daya saing tenaga kerja."
+        "Pelatihan ulang membantu pekerja menyesuaikan diri dengan perubahan teknologi."
       ],
       "correct": [
-        0,
-        1
+        2,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator kualitas sdm dan ketenagakerjaan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator kualitas sdm dan ketenagakerjaan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Keterkaitan pendidikan dengan industri mengurangi kesenjangan kompetensi.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator kualitas sdm dan ketenagakerjaan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Pelatihan ulang membantu pekerja menyesuaikan diri dengan perubahan teknologi."
       ],
-      "explanation": "A. Menyelaraskan kurikulum/pelatihan dengan kebutuhan industri; B. Memperluas reskilling-upskilling dan penempatan kerja."
+      "explanation": "Jawaban benar: C dan E.\n\nC. Keterkaitan pendidikan dengan industri mengurangi kesenjangan kompetensi.\nE. Pelatihan ulang membantu pekerja menyesuaikan diri dengan perubahan teknologi."
     },
     {
       "id": 38,
@@ -1677,26 +1737,26 @@ window.GEOGRAFI_DATA = {
       "level": "C5",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Pabrik menggunakan otomatisasi dan banyak lulusan belum memiliki keterampilan digital. Dua kebijakan yang dapat meningkatkan kualitas SDM dan penyerapan kerja adalah ...",
+      "stem": "Sebuah daerah mengalami pertumbuhan ekonomi tetapi pengangguran terdidik tetap tinggi. Dua kebijakan yang paling langsung memperbaiki kecocokan tenaga kerja adalah ...",
       "options": [
-        "Keterkaitan pendidikan dengan industri mengurangi kesenjangan kompetensi.",
-        "Pelatihan ulang membantu pekerja menyesuaikan diri dengan perubahan teknologi.",
+        "Mengandalkan pertumbuhan output tanpa penciptaan pekerjaan belum tentu tidak menjawab jobless growth.",
+        "Melarang teknologi tidak dapat dianggap sebagai strategi peningkatan daya saing tenaga kerja.",
         "Mengurangi akses pendidikan tidak meningkatkan kualitas SDM.",
-        "Mengandalkan pertumbuhan output tanpa penciptaan pekerjaan tidak menjawab jobless growth.",
-        "Melarang teknologi bukan strategi peningkatan daya saing tenaga kerja."
+        "Program peningkatan keterampilan dan layanan penempatan kerja perlu diperluas bagi pencari kerja.",
+        "Kurikulum vokasi dan pelatihan perlu diselaraskan dengan kompetensi yang dicari dunia kerja."
       ],
       "correct": [
-        0,
-        1
+        3,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator kualitas sdm dan ketenagakerjaan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator kualitas sdm dan ketenagakerjaan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator kualitas sdm dan ketenagakerjaan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Program peningkatan keterampilan dan layanan penempatan kerja perlu diperluas bagi pencari kerja.",
+        "Tepat. Kurikulum vokasi dan pelatihan perlu diselaraskan dengan kompetensi yang dicari dunia kerja."
       ],
-      "explanation": "A. Menyelaraskan kurikulum/pelatihan dengan kebutuhan industri; B. Memperluas reskilling-upskilling dan penempatan kerja."
+      "explanation": "Jawaban benar: D dan E.\n\nD. Program peningkatan keterampilan dan layanan penempatan kerja perlu diperluas bagi pencari kerja.\nE. Kurikulum vokasi dan pelatihan perlu diselaraskan dengan kompetensi yang dicari dunia kerja."
     },
     {
       "id": 39,
@@ -1707,23 +1767,23 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Titik henti antara Kota A dan B berada 12 km dari Kota B. Sebuah klinik berada 8 km dari Kota B pada jalur yang sama. Wilayah pengaruh yang lebih dominan untuk klinik tersebut adalah ...",
       "options": [
-        "Kota A",
-        "Kota B",
         "Keduanya sama kuat",
         "Tidak dapat ditentukan sama sekali",
-        "Wilayah di luar kedua kota"
+        "Kota B",
+        "Wilayah di luar kedua kota",
+        "Kota A"
       ],
       "correct": [
-        1
+        2
       ],
       "reasons": [
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Klinik berjarak 8 km dari B, sedangkan titik henti 12 km dari B. Klinik masih berada di sisi pengaruh B.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Tepat. Kota B",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
       ],
-      "explanation": "Klinik berjarak 8 km dari B, sedangkan titik henti 12 km dari B. Klinik masih berada di sisi pengaruh B."
+      "explanation": "Jawaban benar: C.\n\nKlinik berjarak 8 km dari B, sedangkan titik henti 12 km dari B. Klinik masih berada di sisi pengaruh B."
     },
     {
       "id": 40,
@@ -1735,22 +1795,22 @@ window.GEOGRAFI_DATA = {
       "stem": "Titik henti dua kota terletak 10 km dari Kota X. Pasar baru berada 14 km dari Kota X pada arah menuju Kota Y. Kota yang cenderung lebih dominan menjangkau pasar adalah ...",
       "options": [
         "Kota X",
-        "Kota Y",
         "Keduanya sama kuat",
         "Tidak ada wilayah pengaruh",
+        "Kota Y",
         "Wilayah administratif terdekat"
       ],
       "correct": [
-        1
+        3
       ],
       "reasons": [
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pasar berada 14 km dari X, lebih jauh dari titik henti 10 km dari X, sehingga berada di sisi pengaruh Y.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Tepat. Kota Y",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
       ],
-      "explanation": "Pasar berada 14 km dari X, lebih jauh dari titik henti 10 km dari X, sehingga berada di sisi pengaruh Y."
+      "explanation": "Jawaban benar: D.\n\nPasar berada 14 km dari X, lebih jauh dari titik henti 10 km dari X, sehingga berada di sisi pengaruh Y."
     },
     {
       "id": 41,
@@ -1761,23 +1821,36 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Kota A memiliki 400.000 penduduk, Kota B 200.000 penduduk, dan jarak keduanya 20 km. Nilai interaksi I = (P1 × P2)/d² adalah ...",
       "options": [
+        "400.000.000",
         "40.000.000",
         "100.000.000",
         "150.000.000",
-        "200.000.000",
-        "400.000.000"
+        "200.000.000"
       ],
       "correct": [
-        3
+        4
       ],
       "reasons": [
-        "Tidak sesuai hasil perhitungan.",
-        "Tidak sesuai hasil perhitungan.",
-        "Tidak sesuai hasil perhitungan.",
-        "I = (400.000 × 200.000) / 20² = 80.000.000.000 / 400 = 200.000.000.",
-        "Tidak sesuai hasil perhitungan."
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Tepat. 200.000.000"
       ],
-      "explanation": "I = (400.000 × 200.000) / 20² = 80.000.000.000 / 400 = 200.000.000."
+      "explanation": "Jawaban benar: E.\n\nI = (400.000 × 200.000) / 20² = 80.000.000.000 / 400 = 200.000.000.",
+      "visual": {
+        "type": "gravity",
+        "caption": "Diagram interaksi dua kota. Besar lingkaran menggambarkan jumlah penduduk, sedangkan jarak antarpusat kota menjadi faktor pelemah interaksi.",
+        "cityA": {
+          "name": "Kota A",
+          "population": 400000
+        },
+        "cityB": {
+          "name": "Kota B",
+          "population": 200000
+        },
+        "distanceKm": 20
+      }
     },
     {
       "id": 42,
@@ -1788,23 +1861,36 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Kota P berpenduduk 150.000 jiwa, Kota Q 10.000 jiwa, dan jaraknya 5 km. Hitung kekuatan interaksi dengan model gravitasi.",
       "options": [
-        "20.000.000",
-        "40.000.000",
         "60.000.000",
         "80.000.000",
-        "100.000.000"
+        "100.000.000",
+        "20.000.000",
+        "40.000.000"
       ],
       "correct": [
-        2
+        0
       ],
       "reasons": [
-        "Tidak sesuai hasil perhitungan.",
-        "Tidak sesuai hasil perhitungan.",
-        "I = (150.000 × 10.000) / 5² = 1.500.000.000 / 25 = 60.000.000.",
-        "Tidak sesuai hasil perhitungan.",
-        "Tidak sesuai hasil perhitungan."
+        "Tepat. 60.000.000",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan."
       ],
-      "explanation": "I = (150.000 × 10.000) / 5² = 1.500.000.000 / 25 = 60.000.000."
+      "explanation": "Jawaban benar: A.\n\nI = (150.000 × 10.000) / 5² = 1.500.000.000 / 25 = 60.000.000.",
+      "visual": {
+        "type": "gravity",
+        "caption": "Diagram interaksi dua kota. Besar lingkaran menggambarkan jumlah penduduk, sedangkan jarak antarpusat kota menjadi faktor pelemah interaksi.",
+        "cityA": {
+          "name": "Kota A",
+          "population": 150000
+        },
+        "cityB": {
+          "name": "Kota B",
+          "population": 10000
+        },
+        "distanceKm": 5
+      }
     },
     {
       "id": 43,
@@ -1815,23 +1901,37 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Nilai interaksi dua kota adalah 2.000.000.000, jarak 10 km, dan populasi Kota A 100.000 jiwa. Berdasarkan model gravitasi, populasi Kota B adalah ...",
       "options": [
-        "500.000 jiwa",
         "1.000.000 jiwa",
         "2.000.000 jiwa",
         "2.500.000 jiwa",
-        "3.000.000 jiwa"
+        "3.000.000 jiwa",
+        "500.000 jiwa"
       ],
       "correct": [
-        2
+        1
       ],
       "reasons": [
-        "Tidak sesuai hasil perhitungan.",
-        "Tidak sesuai hasil perhitungan.",
-        "P2 = (I × d²)/P1 = (2.000.000.000 × 100)/100.000 = 2.000.000 jiwa.",
-        "Tidak sesuai hasil perhitungan.",
-        "Tidak sesuai hasil perhitungan."
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Tepat. 2.000.000 jiwa",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan."
       ],
-      "explanation": "P2 = (I × d²)/P1 = (2.000.000.000 × 100)/100.000 = 2.000.000 jiwa."
+      "explanation": "Jawaban benar: B.\n\nP2 = (I × d²)/P1 = (2.000.000.000 × 100)/100.000 = 2.000.000 jiwa.",
+      "visual": {
+        "type": "gravity-unknown",
+        "caption": "Skema Model Gravitasi. Gunakan populasi yang diketahui, jarak, dan nilai interaksi untuk mencari populasi kota lainnya.",
+        "cityA": {
+          "name": "Kota A",
+          "population": 100000
+        },
+        "cityB": {
+          "name": "Kota B",
+          "population": null
+        },
+        "distanceKm": 10,
+        "interaction": "2.000.000.000"
+      }
     },
     {
       "id": 44,
@@ -1852,13 +1952,27 @@ window.GEOGRAFI_DATA = {
         2
       ],
       "reasons": [
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "P2 = (900.000.000 × 900)/300.000 = 2.700.000 jiwa.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Tepat. 2.700.000 jiwa",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
       ],
-      "explanation": "P2 = (900.000.000 × 900)/300.000 = 2.700.000 jiwa."
+      "explanation": "Jawaban benar: C.\n\nP2 = (900.000.000 × 900)/300.000 = 2.700.000 jiwa.",
+      "visual": {
+        "type": "gravity-unknown",
+        "caption": "Skema Model Gravitasi. Gunakan populasi yang diketahui, jarak, dan nilai interaksi untuk mencari populasi kota lainnya.",
+        "cityA": {
+          "name": "Kota M",
+          "population": 300000
+        },
+        "cityB": {
+          "name": "Kota N",
+          "population": null
+        },
+        "distanceKm": 30,
+        "interaction": "900.000.000"
+      }
     },
     {
       "id": 45,
@@ -1869,23 +1983,30 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Jaringan memiliki 5 simpul dan indeks beta 1,6. Jumlah jalur transportasi (e) adalah ...",
       "options": [
+        "9 jalur",
         "5 jalur",
         "6 jalur",
-        "7 jalur",
         "8 jalur",
-        "9 jalur"
+        "7 jalur"
       ],
       "correct": [
         3
       ],
       "reasons": [
-        "Tidak sesuai hasil perhitungan.",
-        "Tidak sesuai hasil perhitungan.",
-        "Tidak sesuai hasil perhitungan.",
-        "e = β × v = 1,6 × 5 = 8 jalur.",
-        "Tidak sesuai hasil perhitungan."
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Belum tepat. Tidak sesuai hasil perhitungan.",
+        "Tepat. 8 jalur",
+        "Belum tepat. Tidak sesuai hasil perhitungan."
       ],
-      "explanation": "e = β × v = 1,6 × 5 = 8 jalur."
+      "explanation": "Jawaban benar: D.\n\ne = β × v = 1,6 × 5 = 8 jalur.",
+      "visual": {
+        "type": "network-beta",
+        "caption": "Jaringan pusat pelayanan. Indeks Beta membandingkan jumlah jalur dengan jumlah simpul (β = e/v).",
+        "nodes": 5,
+        "edges": 8,
+        "beta": "1,6"
+      }
     },
     {
       "id": 46,
@@ -1896,23 +2017,30 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Suatu jaringan pusat pelayanan memiliki 8 simpul dan indeks beta 1,25. Berapa jalur penghubung yang dimiliki jaringan tersebut?",
       "options": [
+        "11 jalur",
+        "12 jalur",
         "8 jalur",
         "9 jalur",
-        "10 jalur",
-        "11 jalur",
-        "12 jalur"
+        "10 jalur"
       ],
       "correct": [
-        2
+        4
       ],
       "reasons": [
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "e = β × v = 1,25 × 8 = 10 jalur.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Tepat. 10 jalur"
       ],
-      "explanation": "e = β × v = 1,25 × 8 = 10 jalur."
+      "explanation": "Jawaban benar: E.\n\ne = β × v = 1,25 × 8 = 10 jalur.",
+      "visual": {
+        "type": "network-beta",
+        "caption": "Jaringan pusat pelayanan. Indeks Beta membandingkan jumlah jalur dengan jumlah simpul (β = e/v).",
+        "nodes": 8,
+        "edges": 10,
+        "beta": "1,25"
+      }
     },
     {
       "id": 47,
@@ -1923,23 +2051,29 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Empat simpul permukiman akan dihubungkan menjadi jaringan sirkuler sederhana. Jumlah minimum jalur agar lintasan tertutup terbentuk adalah ...",
       "options": [
-        "2 jalur",
-        "3 jalur",
         "4 jalur",
+        "3 jalur",
         "5 jalur",
-        "6 jalur"
+        "6 jalur",
+        "2 jalur"
       ],
       "correct": [
-        2
+        0
       ],
       "reasons": [
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Siklus sederhana dengan empat simpul memiliki e = v = 4 jalur.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
+        "Tepat. 4 jalur",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
       ],
-      "explanation": "Siklus sederhana dengan empat simpul memiliki e = v = 4 jalur."
+      "explanation": "Jawaban benar: A.\n\nSiklus sederhana dengan empat simpul memiliki e = v = 4 jalur.",
+      "visual": {
+        "type": "network-cycle",
+        "caption": "Jaringan sirkuler sederhana. Setiap simpul terhubung dengan dua simpul tetangga sehingga membentuk satu lintasan tertutup.",
+        "nodes": 4,
+        "edges": 4
+      }
     },
     {
       "id": 48,
@@ -1951,22 +2085,28 @@ window.GEOGRAFI_DATA = {
       "stem": "Jaringan empat terminal dirancang membentuk satu putaran tanpa cabang. Berapa sisi/jalur yang dibutuhkan dalam siklus sederhana?",
       "options": [
         "2 jalur",
-        "3 jalur",
         "4 jalur",
+        "3 jalur",
         "5 jalur",
         "6 jalur"
       ],
       "correct": [
-        2
+        1
       ],
       "reasons": [
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pada jaringan sirkuler sederhana, e sama dengan jumlah simpul, yaitu 4.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
-        "Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Tepat. 4 jalur",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal.",
+        "Belum tepat. Pilihan ini tidak sesuai dengan hasil perhitungan menggunakan rumus dan data pada soal."
       ],
-      "explanation": "Pada jaringan sirkuler sederhana, e sama dengan jumlah simpul, yaitu 4."
+      "explanation": "Jawaban benar: B.\n\nPada jaringan sirkuler sederhana, e sama dengan jumlah simpul, yaitu 4.",
+      "visual": {
+        "type": "network-cycle",
+        "caption": "Jaringan sirkuler sederhana. Setiap simpul terhubung dengan dua simpul tetangga sehingga membentuk satu lintasan tertutup.",
+        "nodes": 4,
+        "edges": 4
+      }
     },
     {
       "id": 49,
@@ -1977,23 +2117,36 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Kota A berpenduduk 800.000 jiwa dan Kota B 200.000 jiwa, jaraknya 50 km. Jarak titik henti dari Kota B adalah ...",
       "options": [
+        "25 km",
         "10 km",
-        "13,3 km",
         "16,7 km",
-        "20 km",
-        "25 km"
+        "13,3 km",
+        "20 km"
       ],
       "correct": [
         2
       ],
       "reasons": [
-        "Tidak sesuai hasil rumus.",
-        "Tidak sesuai hasil rumus.",
-        "d = 50/(1 + √(800.000/200.000)) = 50/(1+2) = 16,7 km.",
-        "Tidak sesuai hasil rumus.",
-        "Tidak sesuai hasil rumus."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori titik henti (breaking point). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori titik henti (breaking point). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. 16,7 km",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori titik henti (breaking point). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori titik henti (breaking point). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "d = 50/(1 + √(800.000/200.000)) = 50/(1+2) = 16,7 km."
+      "explanation": "Jawaban benar: C.\n\nd = 50/(1 + √(800.000/200.000)) = 50/(1+2) = 16,7 km.",
+      "visual": {
+        "type": "breaking-point",
+        "caption": "Skema dua kota dan lokasi titik henti. Titik henti dihitung dengan mempertimbangkan perbandingan populasi serta jarak antarkota.",
+        "cityA": {
+          "name": "Kota A/M",
+          "population": 800000
+        },
+        "cityB": {
+          "name": "Kota B",
+          "population": 200000
+        },
+        "distanceKm": 50
+      }
     },
     {
       "id": 50,
@@ -2004,23 +2157,36 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Kota M berpenduduk 500.000 jiwa dan Kota N 125.000 jiwa dengan jarak 24 km. Berapa jarak titik henti dari Kota N?",
       "options": [
-        "4 km",
-        "6 km",
-        "8 km",
         "12 km",
-        "16 km"
+        "16 km",
+        "4 km",
+        "8 km",
+        "6 km"
       ],
       "correct": [
-        2
+        3
       ],
       "reasons": [
-        "Tidak sesuai hasil rumus.",
-        "Tidak sesuai hasil rumus.",
-        "d = 24/(1 + √(500.000/125.000)) = 24/(1+2) = 8 km.",
-        "Tidak sesuai hasil rumus.",
-        "Tidak sesuai hasil rumus."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori titik henti (breaking point). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori titik henti (breaking point). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori titik henti (breaking point). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. 8 km",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori titik henti (breaking point). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "d = 24/(1 + √(500.000/125.000)) = 24/(1+2) = 8 km."
+      "explanation": "Jawaban benar: D.\n\nd = 24/(1 + √(500.000/125.000)) = 24/(1+2) = 8 km.",
+      "visual": {
+        "type": "breaking-point",
+        "caption": "Skema dua kota dan lokasi titik henti. Titik henti dihitung dengan mempertimbangkan perbandingan populasi serta jarak antarkota.",
+        "cityA": {
+          "name": "Kota A/M",
+          "population": 500000
+        },
+        "cityB": {
+          "name": "Kota N",
+          "population": 125000
+        },
+        "distanceKm": 24
+      }
     },
     {
       "id": 51,
@@ -2042,13 +2208,13 @@ window.GEOGRAFI_DATA = {
         1
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Diversifikasi kegiatan ekonomi menandakan desa mulai bergerak keluar dari pola subsisten.",
+        "Tepat. Perbaikan akses, pendidikan, dan teknologi merupakan indikator perubahan menuju swakarya.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator klasifikasi tahap perkembangan desa. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator klasifikasi tahap perkembangan desa. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator klasifikasi tahap perkembangan desa. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Muncul diversifikasi mata pencaharian dan usaha; B. Akses serta pemanfaatan teknologi dan pendidikan meningkat."
+      "explanation": "Jawaban benar: A dan B.\n\nA. Diversifikasi kegiatan ekonomi menandakan desa mulai bergerak keluar dari pola subsisten.\nB. Perbaikan akses, pendidikan, dan teknologi merupakan indikator perubahan menuju swakarya."
     },
     {
       "id": 52,
@@ -2057,26 +2223,26 @@ window.GEOGRAFI_DATA = {
       "level": "C3",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Sebuah desa mulai berhubungan dengan pasar luar dan sebagian penduduk bekerja di sektor non-pertanian. Dua perubahan yang mendukung klasifikasi Swakarya adalah ...",
+      "stem": "Desa mulai mengembangkan usaha olahan pangan, koperasi, dan layanan pendidikan yang lebih baik. Dua indikator yang menunjukkan perubahan ke tahap Swakarya adalah ...",
       "options": [
-        "Diversifikasi kegiatan ekonomi menandakan desa mulai bergerak keluar dari pola subsisten.",
-        "Perbaikan akses, pendidikan, dan teknologi merupakan indikator perubahan menuju swakarya.",
+        "Peningkatan akses pendidikan serta pemanfaatan teknologi memperkuat kapasitas masyarakat desa.",
+        "Penurunan akses pelayanan tidak dapat dianggap sebagai indikator perkembangan desa.",
+        "Diversifikasi pekerjaan dan berkembangnya usaha produktif menjadi tanda perubahan sosial-ekonomi desa.",
         "Ketergantungan penuh pada cara tradisional tanpa perubahan lebih dekat dengan swadaya.",
-        "Isolasi sosial dan ekonomi tidak menunjukkan proses transisi.",
-        "Penurunan akses pelayanan bukan indikator perkembangan desa."
+        "Isolasi sosial dan ekonomi belum tentu tidak menunjukkan proses transisi."
       ],
       "correct": [
         0,
-        1
+        2
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Peningkatan akses pendidikan serta pemanfaatan teknologi memperkuat kapasitas masyarakat desa.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator klasifikasi tahap perkembangan desa. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Diversifikasi pekerjaan dan berkembangnya usaha produktif menjadi tanda perubahan sosial-ekonomi desa.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator klasifikasi tahap perkembangan desa. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator klasifikasi tahap perkembangan desa. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Muncul diversifikasi mata pencaharian dan usaha; B. Akses serta pemanfaatan teknologi dan pendidikan meningkat."
+      "explanation": "Jawaban benar: A dan C.\n\nA. Peningkatan akses pendidikan serta pemanfaatan teknologi memperkuat kapasitas masyarakat desa.\nC. Diversifikasi pekerjaan dan berkembangnya usaha produktif menjadi tanda perubahan sosial-ekonomi desa."
     },
     {
       "id": 53,
@@ -2088,23 +2254,23 @@ window.GEOGRAFI_DATA = {
       "stem": "Arus urbanisasi meningkat karena lapangan kerja dan layanan di desa terbatas. Dua strategi pembangunan yang paling efektif adalah ...",
       "options": [
         "Pengolahan komoditas dan UMKM memperluas lapangan kerja lokal.",
-        "Layanan dasar dan konektivitas mengurangi kesenjangan kesempatan antara desa dan kota.",
-        "Melarang penduduk pindah tidak mengatasi akar ketimpangan wilayah.",
         "Mengurangi akses pendidikan justru memperlemah kualitas SDM desa.",
-        "Memusatkan seluruh investasi di kota memperkuat faktor penarik urbanisasi."
+        "Memusatkan seluruh investasi di kota memperkuat faktor penarik urbanisasi.",
+        "Layanan dasar dan konektivitas mengurangi kesenjangan kesempatan antara desa dan kota.",
+        "Melarang penduduk pindah tidak mengatasi akar ketimpangan wilayah."
       ],
       "correct": [
         0,
-        1
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Pengolahan komoditas dan UMKM memperluas lapangan kerja lokal.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator strategi pembangunan desa & urbanisasi. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator strategi pembangunan desa & urbanisasi. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Layanan dasar dan konektivitas mengurangi kesenjangan kesempatan antara desa dan kota.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator strategi pembangunan desa & urbanisasi. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Mengembangkan industri pengolahan/UMKM berbasis potensi desa; B. Memperbaiki pendidikan, kesehatan, dan konektivitas."
+      "explanation": "Jawaban benar: A dan D.\n\nA. Pengolahan komoditas dan UMKM memperluas lapangan kerja lokal.\nD. Layanan dasar dan konektivitas mengurangi kesenjangan kesempatan antara desa dan kota."
     },
     {
       "id": 54,
@@ -2113,26 +2279,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Kabupaten ingin menahan keluarnya tenaga produktif tanpa membatasi kebebasan bermigrasi. Dua program yang perlu diprioritaskan adalah ...",
+      "stem": "Untuk mengurangi migrasi keluar desa, pemerintah perlu meningkatkan peluang ekonomi sekaligus kualitas hidup setempat. Dua intervensi yang paling tepat adalah ...",
       "options": [
-        "Pengolahan komoditas dan UMKM memperluas lapangan kerja lokal.",
-        "Layanan dasar dan konektivitas mengurangi kesenjangan kesempatan antara desa dan kota.",
+        "Layanan pendidikan, kesehatan, dan konektivitas yang lebih baik meningkatkan kualitas hidup desa.",
         "Melarang penduduk pindah tidak mengatasi akar ketimpangan wilayah.",
         "Mengurangi akses pendidikan justru memperlemah kualitas SDM desa.",
-        "Memusatkan seluruh investasi di kota memperkuat faktor penarik urbanisasi."
+        "Memusatkan seluruh investasi di kota memperkuat faktor penarik urbanisasi.",
+        "Pengolahan hasil pertanian dan UMKM berbasis potensi lokal dapat menciptakan pekerjaan di desa."
       ],
       "correct": [
         0,
-        1
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Layanan pendidikan, kesehatan, dan konektivitas yang lebih baik meningkatkan kualitas hidup desa.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator strategi pembangunan desa & urbanisasi. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator strategi pembangunan desa & urbanisasi. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator strategi pembangunan desa & urbanisasi. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Pengolahan hasil pertanian dan UMKM berbasis potensi lokal dapat menciptakan pekerjaan di desa."
       ],
-      "explanation": "A. Mengembangkan industri pengolahan/UMKM berbasis potensi desa; B. Memperbaiki pendidikan, kesehatan, dan konektivitas."
+      "explanation": "Jawaban benar: A dan E.\n\nA. Layanan pendidikan, kesehatan, dan konektivitas yang lebih baik meningkatkan kualitas hidup desa.\nE. Pengolahan hasil pertanian dan UMKM berbasis potensi lokal dapat menciptakan pekerjaan di desa."
     },
     {
       "id": 55,
@@ -2143,24 +2309,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Dua konsep utama yang digunakan Christaller untuk menjelaskan keberadaan dan hierarki pusat pelayanan adalah ...",
       "options": [
+        "Batas kabupaten tidak menjelaskan hierarki pelayanan dalam teori ini.",
         "Threshold menjelaskan jumlah minimum penduduk/konsumen yang dibutuhkan agar layanan layak.",
         "Range merupakan jarak maksimum yang bersedia ditempuh konsumen untuk memperoleh layanan.",
         "Kemiringan lereng bukan dua faktor dasar hierarki tempat sentral.",
-        "Jumlah kendaraan di satu terminal tidak menggantikan konsep threshold.",
-        "Batas kabupaten tidak menjelaskan hierarki pelayanan dalam teori ini."
+        "Jumlah kendaraan di satu terminal tidak menggantikan konsep threshold."
       ],
       "correct": [
-        0,
-        1
+        1,
+        2
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori tempat sentral (christaller). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Threshold menjelaskan jumlah minimum penduduk/konsumen yang dibutuhkan agar layanan layak.",
+        "Tepat. Range merupakan jarak maksimum yang bersedia ditempuh konsumen untuk memperoleh layanan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori tempat sentral (christaller). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori tempat sentral (christaller). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Threshold atau ambang batas konsumen; B. Range atau jangkauan pelayanan."
+      "explanation": "Jawaban benar: B dan C.\n\nB. Threshold menjelaskan jumlah minimum penduduk/konsumen yang dibutuhkan agar layanan layak.\nC. Range merupakan jarak maksimum yang bersedia ditempuh konsumen untuk memperoleh layanan."
     },
     {
       "id": 56,
@@ -2169,26 +2335,26 @@ window.GEOGRAFI_DATA = {
       "level": "C2",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Dalam Teori Tempat Sentral, faktor apa yang menjelaskan jumlah konsumen minimal dan jarak jangkauan suatu layanan?",
+      "stem": "Dua wilayah pelayanan memiliki jumlah calon pengguna berbeda dan fasilitas dengan skala layanan berbeda. Dua konsep yang menjelaskan kelayakan dan jangkauan fasilitas adalah ...",
       "options": [
-        "Threshold menjelaskan jumlah minimum penduduk/konsumen yang dibutuhkan agar layanan layak.",
-        "Range merupakan jarak maksimum yang bersedia ditempuh konsumen untuk memperoleh layanan.",
-        "Kemiringan lereng bukan dua faktor dasar hierarki tempat sentral.",
-        "Jumlah kendaraan di satu terminal tidak menggantikan konsep threshold.",
-        "Batas kabupaten tidak menjelaskan hierarki pelayanan dalam teori ini."
+        "Jumlah kendaraan di satu terminal belum tentu tidak menggantikan konsep threshold.",
+        "Range menunjukkan jarak maksimum yang bersedia ditempuh konsumen untuk memperoleh layanan.",
+        "Batas kabupaten tidak menjelaskan hierarki pelayanan dalam teori ini.",
+        "Threshold menunjukkan jumlah minimum konsumen agar suatu fasilitas dapat bertahan.",
+        "Kemiringan lereng bukan dua faktor dasar hierarki tempat sentral."
       ],
       "correct": [
-        0,
-        1
+        1,
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori tempat sentral (christaller). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Range menunjukkan jarak maksimum yang bersedia ditempuh konsumen untuk memperoleh layanan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori tempat sentral (christaller). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Threshold menunjukkan jumlah minimum konsumen agar suatu fasilitas dapat bertahan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator teori tempat sentral (christaller). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Threshold atau ambang batas konsumen; B. Range atau jangkauan pelayanan."
+      "explanation": "Jawaban benar: B dan D.\n\nB. Range menunjukkan jarak maksimum yang bersedia ditempuh konsumen untuk memperoleh layanan.\nD. Threshold menunjukkan jumlah minimum konsumen agar suatu fasilitas dapat bertahan."
     },
     {
       "id": 57,
@@ -2199,24 +2365,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Desa di pinggir kota mengalami pembangunan perumahan, gudang, dan masih memiliki sawah yang tersisa. Dua fenomena yang menunjukkan karakter peri-urban adalah ...",
       "options": [
-        "Peri-urban dicirikan perpaduan aktivitas dan penggunaan lahan desa-kota.",
-        "Tekanan pertumbuhan kota sering mengubah sawah atau kebun menjadi fungsi terbangun.",
         "Penggunaan lahan yang sepenuhnya homogen dan tidak berubah bukan ciri utama peri-urban.",
+        "Peri-urban dicirikan perpaduan aktivitas dan penggunaan lahan desa-kota.",
         "Interaksi yang makin lemah dengan kota inti tidak menjelaskan zona peralihan.",
-        "Tidak ada perubahan harga lahan atau aktivitas bukan fenomena dominan peri-urban."
+        "Tidak ada perubahan harga lahan atau aktivitas bukan fenomena dominan peri-urban.",
+        "Tekanan pertumbuhan kota sering mengubah sawah atau kebun menjadi fungsi terbangun."
       ],
       "correct": [
-        0,
-        1
+        1,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator karakteristik wilayah peri-urban. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Peri-urban dicirikan perpaduan aktivitas dan penggunaan lahan desa-kota.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator karakteristik wilayah peri-urban. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator karakteristik wilayah peri-urban. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Tekanan pertumbuhan kota sering mengubah sawah atau kebun menjadi fungsi terbangun."
       ],
-      "explanation": "A. Penggunaan lahan campuran dan transisi desa-kota; B. Konversi lahan serta pertumbuhan perumahan/industri."
+      "explanation": "Jawaban benar: B dan E.\n\nB. Peri-urban dicirikan perpaduan aktivitas dan penggunaan lahan desa-kota.\nE. Tekanan pertumbuhan kota sering mengubah sawah atau kebun menjadi fungsi terbangun."
     },
     {
       "id": 58,
@@ -2225,26 +2391,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Di kawasan pinggiran metropolitan, penduduk banyak bekerja di kota tetapi tinggal di lingkungan yang masih memiliki aktivitas pertanian. Dua ciri peri-urban yang tampak adalah ...",
+      "stem": "Di pinggiran kota, sawah berubah menjadi perumahan, gudang, dan pusat perdagangan. Dua ciri peri-urban yang tampak adalah ...",
       "options": [
-        "Peri-urban dicirikan perpaduan aktivitas dan penggunaan lahan desa-kota.",
-        "Tekanan pertumbuhan kota sering mengubah sawah atau kebun menjadi fungsi terbangun.",
-        "Penggunaan lahan yang sepenuhnya homogen dan tidak berubah bukan ciri utama peri-urban.",
-        "Interaksi yang makin lemah dengan kota inti tidak menjelaskan zona peralihan.",
-        "Tidak ada perubahan harga lahan atau aktivitas bukan fenomena dominan peri-urban."
+        "Tidak ada perubahan harga lahan atau aktivitas tidak dapat dianggap sebagai fenomena dominan peri-urban.",
+        "Penggunaan lahan yang sepenuhnya homogen dan tidak berubah bukan ciri paling menentukan peri-urban.",
+        "Pertumbuhan perumahan serta kegiatan industri sering mengubah lahan pertanian di pinggiran kota.",
+        "Peri-urban memperlihatkan percampuran penggunaan lahan dan karakter desa-kota.",
+        "Interaksi yang makin lemah dengan kota inti belum tentu tidak menjelaskan zona peralihan."
       ],
       "correct": [
-        0,
-        1
+        2,
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator karakteristik wilayah peri-urban. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator karakteristik wilayah peri-urban. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Pertumbuhan perumahan serta kegiatan industri sering mengubah lahan pertanian di pinggiran kota.",
+        "Tepat. Peri-urban memperlihatkan percampuran penggunaan lahan dan karakter desa-kota.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator karakteristik wilayah peri-urban. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Penggunaan lahan campuran dan transisi desa-kota; B. Konversi lahan serta pertumbuhan perumahan/industri."
+      "explanation": "Jawaban benar: C dan D.\n\nC. Pertumbuhan perumahan serta kegiatan industri sering mengubah lahan pertanian di pinggiran kota.\nD. Peri-urban memperlihatkan percampuran penggunaan lahan dan karakter desa-kota."
     },
     {
       "id": 59,
@@ -2255,24 +2421,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Desa memasok padi untuk kota, sedangkan kota menyediakan modal, teknologi, dan pasar. Dua elemen yang menjamin interdependensi berkelanjutan adalah ...",
       "options": [
-        "Interdependensi terjadi karena desa dan kota memiliki fungsi yang saling melengkapi.",
-        "Transportasi dan informasi memastikan arus barang serta jasa berlangsung teratur.",
-        "Hubungan satu arah yang eksploitatif tidak menjamin keberlanjutan.",
         "Isolasi pasar menghambat pertukaran produk desa-kota.",
-        "Keseragaman seluruh aktivitas tidak menciptakan kebutuhan saling melengkapi."
+        "Keseragaman seluruh aktivitas tidak menciptakan kebutuhan saling melengkapi.",
+        "Interdependensi terjadi karena desa dan kota memiliki fungsi yang saling melengkapi.",
+        "Hubungan satu arah yang eksploitatif tidak menjamin keberlanjutan.",
+        "Transportasi dan informasi memastikan arus barang serta jasa berlangsung teratur."
       ],
       "correct": [
-        0,
-        1
+        2,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep interdependensi desa-kota. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep interdependensi desa-kota. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Interdependensi terjadi karena desa dan kota memiliki fungsi yang saling melengkapi.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep interdependensi desa-kota. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Transportasi dan informasi memastikan arus barang serta jasa berlangsung teratur."
       ],
-      "explanation": "A. Pertukaran kebutuhan yang saling melengkapi; B. Konektivitas distribusi dan informasi yang andal."
+      "explanation": "Jawaban benar: C dan E.\n\nC. Interdependensi terjadi karena desa dan kota memiliki fungsi yang saling melengkapi.\nE. Transportasi dan informasi memastikan arus barang serta jasa berlangsung teratur."
     },
     {
       "id": 60,
@@ -2281,26 +2447,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Industri tekstil kota membutuhkan hasil pertanian desa dan desa membutuhkan jasa keuangan serta pasar kota. Apa dua hal yang harus diperkuat untuk menjaga hubungan tersebut?",
+      "stem": "Pabrik di kota membutuhkan hasil pertanian desa, sedangkan desa memerlukan pasar dan layanan keuangan kota. Dua unsur yang membuat hubungan saling menguntungkan adalah ...",
       "options": [
-        "Interdependensi terjadi karena desa dan kota memiliki fungsi yang saling melengkapi.",
-        "Transportasi dan informasi memastikan arus barang serta jasa berlangsung teratur.",
         "Hubungan satu arah yang eksploitatif tidak menjamin keberlanjutan.",
         "Isolasi pasar menghambat pertukaran produk desa-kota.",
-        "Keseragaman seluruh aktivitas tidak menciptakan kebutuhan saling melengkapi."
+        "Keseragaman seluruh aktivitas tidak menciptakan kebutuhan saling melengkapi.",
+        "Transportasi serta jaringan informasi menjaga arus barang dan jasa antardaerah.",
+        "Desa dan kota saling membutuhkan melalui pertukaran pangan, tenaga kerja, jasa, dan pasar."
       ],
       "correct": [
-        0,
-        1
+        3,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep interdependensi desa-kota. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep interdependensi desa-kota. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator konsep interdependensi desa-kota. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Transportasi serta jaringan informasi menjaga arus barang dan jasa antardaerah.",
+        "Tepat. Desa dan kota saling membutuhkan melalui pertukaran pangan, tenaga kerja, jasa, dan pasar."
       ],
-      "explanation": "A. Pertukaran kebutuhan yang saling melengkapi; B. Konektivitas distribusi dan informasi yang andal."
+      "explanation": "Jawaban benar: D dan E.\n\nD. Transportasi serta jaringan informasi menjaga arus barang dan jasa antardaerah.\nE. Desa dan kota saling membutuhkan melalui pertukaran pangan, tenaga kerja, jasa, dan pasar."
     },
     {
       "id": 61,
@@ -2313,22 +2479,22 @@ window.GEOGRAFI_DATA = {
       "options": [
         "Ruang terbuka dan resapan menjaga fungsi ekologis pinggiran kota.",
         "Zona transisi dapat memisahkan kegiatan yang berpotensi saling mengganggu.",
+        "Memusatkan industri berat di buffer tanpa pengendalian bertentangan dengan tujuan transisi.",
         "Mendorong pembangunan padat tanpa batas justru menghilangkan fungsi penyangga.",
-        "Menutup semua akses publik tidak otomatis menjadi fungsi sosial zona penyangga.",
-        "Memusatkan industri berat di buffer tanpa pengendalian bertentangan dengan tujuan transisi."
+        "Menutup semua akses publik tidak otomatis menjadi fungsi sosial zona penyangga."
       ],
       "correct": [
         0,
         1
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Ruang terbuka dan resapan menjaga fungsi ekologis pinggiran kota.",
+        "Tepat. Zona transisi dapat memisahkan kegiatan yang berpotensi saling mengganggu.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator zona penyangga (buffer zone) perkotaan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator zona penyangga (buffer zone) perkotaan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator zona penyangga (buffer zone) perkotaan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Mempertahankan ruang terbuka dan resapan; B. Mengendalikan konflik penggunaan lahan di zona transisi."
+      "explanation": "Jawaban benar: A dan B.\n\nA. Ruang terbuka dan resapan menjaga fungsi ekologis pinggiran kota.\nB. Zona transisi dapat memisahkan kegiatan yang berpotensi saling mengganggu."
     },
     {
       "id": 62,
@@ -2337,26 +2503,26 @@ window.GEOGRAFI_DATA = {
       "level": "C3",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Daerah di luar titik henti kota direncanakan sebagai area transisi. Dua manfaat zona penyangga bagi lingkungan dan masyarakat adalah ...",
+      "stem": "Pemerintah menetapkan lahan terbuka antara kawasan permukiman dan industri. Dua fungsi zona penyangga yang paling tepat adalah ...",
       "options": [
-        "Ruang terbuka dan resapan menjaga fungsi ekologis pinggiran kota.",
-        "Zona transisi dapat memisahkan kegiatan yang berpotensi saling mengganggu.",
-        "Mendorong pembangunan padat tanpa batas justru menghilangkan fungsi penyangga.",
-        "Menutup semua akses publik tidak otomatis menjadi fungsi sosial zona penyangga.",
-        "Memusatkan industri berat di buffer tanpa pengendalian bertentangan dengan tujuan transisi."
+        "Zona transisi mengurangi benturan antara kegiatan yang berpotensi saling mengganggu.",
+        "Menutup semua akses publik belum tentu tidak otomatis menjadi fungsi sosial zona penyangga.",
+        "Ruang terbuka dan lahan resapan membantu mempertahankan fungsi ekologis pinggiran kota.",
+        "Memusatkan industri berat di buffer tanpa pengendalian bertentangan dengan tujuan transisi.",
+        "Mendorong pembangunan padat tanpa batas justru menghilangkan fungsi penyangga."
       ],
       "correct": [
         0,
-        1
+        2
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Zona transisi mengurangi benturan antara kegiatan yang berpotensi saling mengganggu.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator zona penyangga (buffer zone) perkotaan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Ruang terbuka dan lahan resapan membantu mempertahankan fungsi ekologis pinggiran kota.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator zona penyangga (buffer zone) perkotaan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator zona penyangga (buffer zone) perkotaan. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Mempertahankan ruang terbuka dan resapan; B. Mengendalikan konflik penggunaan lahan di zona transisi."
+      "explanation": "Jawaban benar: A dan C.\n\nA. Zona transisi mengurangi benturan antara kegiatan yang berpotensi saling mengganggu.\nC. Ruang terbuka dan lahan resapan membantu mempertahankan fungsi ekologis pinggiran kota."
     },
     {
       "id": 63,
@@ -2368,23 +2534,23 @@ window.GEOGRAFI_DATA = {
       "stem": "Kota yang berkembang menjadi metropolis menarik investasi besar, tetapi pekerja berpenghasilan rendah semakin sulit memperoleh hunian. Dua masalah yang muncul adalah ...",
       "options": [
         "Permintaan lahan tinggi dapat menaikkan harga dan mendorong warga berpendapatan rendah ke pinggiran.",
-        "Ketimpangan akses layanan dan hunian informal dapat tumbuh ketika suplai terjangkau tertinggal.",
         "Peningkatan akses layanan yang merata merupakan dampak positif, bukan masalah sosial-ekonomi.",
         "Penurunan kemacetan bukan permasalahan akibat perkembangan metropolis.",
+        "Ketimpangan akses layanan dan hunian informal dapat tumbuh ketika suplai terjangkau tertinggal.",
         "Ketersediaan ruang terbuka yang bertambah bukan contoh masalah yang dimaksud."
       ],
       "correct": [
         0,
-        1
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Permintaan lahan tinggi dapat menaikkan harga dan mendorong warga berpendapatan rendah ke pinggiran.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak perkembangan kota metropolis. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak perkembangan kota metropolis. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Ketimpangan akses layanan dan hunian informal dapat tumbuh ketika suplai terjangkau tertinggal.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak perkembangan kota metropolis. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Meningkatnya harga lahan/hunian dan tekanan keterjangkauan; B. Ketimpangan sosial serta tumbuhnya permukiman informal."
+      "explanation": "Jawaban benar: A dan D.\n\nA. Permintaan lahan tinggi dapat menaikkan harga dan mendorong warga berpendapatan rendah ke pinggiran.\nD. Ketimpangan akses layanan dan hunian informal dapat tumbuh ketika suplai terjangkau tertinggal."
     },
     {
       "id": 64,
@@ -2393,26 +2559,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Pertumbuhan metropolis memusatkan pekerjaan dan layanan, sementara infrastruktur tertinggal. Dua masalah sosial-ekonomi yang mungkin muncul adalah ...",
+      "stem": "Pertumbuhan metropolis menarik investasi dan penduduk, tetapi tidak semua kelompok memperoleh manfaat yang sama. Dua persoalan sosial-ekonomi yang mungkin muncul adalah ...",
       "options": [
-        "Permintaan lahan tinggi dapat menaikkan harga dan mendorong warga berpendapatan rendah ke pinggiran.",
-        "Ketimpangan akses layanan dan hunian informal dapat tumbuh ketika suplai terjangkau tertinggal.",
+        "Ketertinggalan layanan terjangkau dapat memperlebar ketimpangan dan memicu permukiman informal.",
+        "Ketersediaan ruang terbuka yang bertambah tidak dapat dianggap sebagai contoh masalah yang dimaksud.",
         "Peningkatan akses layanan yang merata merupakan dampak positif, bukan masalah sosial-ekonomi.",
         "Penurunan kemacetan bukan permasalahan akibat perkembangan metropolis.",
-        "Ketersediaan ruang terbuka yang bertambah bukan contoh masalah yang dimaksud."
+        "Kenaikan permintaan lahan dapat meningkatkan harga hunian dan mendorong keterdesakan kelompok berpendapatan rendah."
       ],
       "correct": [
         0,
-        1
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Ketertinggalan layanan terjangkau dapat memperlebar ketimpangan dan memicu permukiman informal.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak perkembangan kota metropolis. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak perkembangan kota metropolis. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak perkembangan kota metropolis. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Kenaikan permintaan lahan dapat meningkatkan harga hunian dan mendorong keterdesakan kelompok berpendapatan rendah."
       ],
-      "explanation": "A. Meningkatnya harga lahan/hunian dan tekanan keterjangkauan; B. Ketimpangan sosial serta tumbuhnya permukiman informal."
+      "explanation": "Jawaban benar: A dan E.\n\nA. Ketertinggalan layanan terjangkau dapat memperlebar ketimpangan dan memicu permukiman informal.\nE. Kenaikan permintaan lahan dapat meningkatkan harga hunian dan mendorong keterdesakan kelompok berpendapatan rendah."
     },
     {
       "id": 65,
@@ -2423,24 +2589,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Kota industri berkembang cepat dan menarik pekerja terampil serta investasi dari desa sekitarnya. Dua aliran sumber daya yang menunjukkan polarisasi adalah ...",
       "options": [
+        "Peningkatan kapasitas produksi lokal merupakan upaya menahan polarisasi, bukan aliran tersedot.",
         "Pusat pertumbuhan dapat menarik pekerja karena upah dan peluang lebih tinggi.",
         "Investasi dan bahan mentah dapat terkonsentrasi di pusat pengolahan dan pasar.",
-        "Aliran layanan dari kota ke desa bukan contoh sumber daya yang tersedot dari hinterland.",
-        "Peningkatan kapasitas produksi lokal merupakan upaya menahan polarisasi, bukan aliran tersedot.",
-        "Penyebaran pengetahuan ke wilayah sekitar merupakan efek sebar positif."
+        "Penyebaran pengetahuan ke wilayah sekitar merupakan efek sebar positif.",
+        "Aliran layanan dari kota ke desa bukan contoh sumber daya yang tersedot dari hinterland."
       ],
       "correct": [
-        0,
-        1
+        1,
+        2
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator model polarisasi ekonomi. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Pusat pertumbuhan dapat menarik pekerja karena upah dan peluang lebih tinggi.",
+        "Tepat. Investasi dan bahan mentah dapat terkonsentrasi di pusat pengolahan dan pasar.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator model polarisasi ekonomi. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator model polarisasi ekonomi. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Tenaga kerja produktif/terampil; B. Modal dan bahan mentah yang berpindah ke pusat pertumbuhan."
+      "explanation": "Jawaban benar: B dan C.\n\nB. Pusat pertumbuhan dapat menarik pekerja karena upah dan peluang lebih tinggi.\nC. Investasi dan bahan mentah dapat terkonsentrasi di pusat pengolahan dan pasar."
     },
     {
       "id": 66,
@@ -2449,26 +2615,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Pusat pertumbuhan menyerap bahan mentah dan modal dari daerah belakang. Dua sumber daya yang paling rentan tersedot adalah ...",
+      "stem": "Perusahaan besar di pusat pertumbuhan merekrut pekerja dari desa dan membeli bahan mentah dari daerah sekitar. Dua aliran yang menunjukkan efek polarisasi adalah ...",
       "options": [
-        "Pusat pertumbuhan dapat menarik pekerja karena upah dan peluang lebih tinggi.",
-        "Investasi dan bahan mentah dapat terkonsentrasi di pusat pengolahan dan pasar.",
         "Aliran layanan dari kota ke desa bukan contoh sumber daya yang tersedot dari hinterland.",
+        "Modal dan bahan mentah dapat terkonsentrasi di pusat sehingga kapasitas wilayah pemasok melemah.",
         "Peningkatan kapasitas produksi lokal merupakan upaya menahan polarisasi, bukan aliran tersedot.",
+        "Pusat pertumbuhan dapat menarik pekerja terampil dari daerah belakang karena peluang kerja yang lebih besar.",
         "Penyebaran pengetahuan ke wilayah sekitar merupakan efek sebar positif."
       ],
       "correct": [
-        0,
-        1
+        1,
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator model polarisasi ekonomi. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Modal dan bahan mentah dapat terkonsentrasi di pusat sehingga kapasitas wilayah pemasok melemah.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator model polarisasi ekonomi. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Pusat pertumbuhan dapat menarik pekerja terampil dari daerah belakang karena peluang kerja yang lebih besar.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator model polarisasi ekonomi. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Tenaga kerja produktif/terampil; B. Modal dan bahan mentah yang berpindah ke pusat pertumbuhan."
+      "explanation": "Jawaban benar: B dan D.\n\nB. Modal dan bahan mentah dapat terkonsentrasi di pusat sehingga kapasitas wilayah pemasok melemah.\nD. Pusat pertumbuhan dapat menarik pekerja terampil dari daerah belakang karena peluang kerja yang lebih besar."
     },
     {
       "id": 67,
@@ -2479,24 +2645,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Pusat industri membeli bahan pangan dari desa sekitar dan melatih pemasok lokal menggunakan standar mutu baru. Dua kondisi ini menunjukkan ...",
       "options": [
+        "Penurunan kegiatan ekonomi wilayah belakang bukan dampak positif.",
         "Kenaikan permintaan terhadap produk sekitar menunjukkan manfaat menyebar.",
-        "Transfer teknologi dan penciptaan pekerjaan lokal merupakan spread effect.",
         "Penarikan seluruh tenaga kerja terampil dari desa adalah backwash effect.",
         "Konsentrasi modal tanpa hubungan ke wilayah sekitar bukan efek sebar.",
-        "Penurunan kegiatan ekonomi wilayah belakang bukan dampak positif."
+        "Transfer teknologi dan penciptaan pekerjaan lokal merupakan spread effect."
       ],
       "correct": [
-        0,
-        1
+        1,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak pusat pertumbuhan (spread effect). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Kenaikan permintaan terhadap produk sekitar menunjukkan manfaat menyebar.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak pusat pertumbuhan (spread effect). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak pusat pertumbuhan (spread effect). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Transfer teknologi dan penciptaan pekerjaan lokal merupakan spread effect."
       ],
-      "explanation": "A. Produsen lokal mendapat pasar baru; B. Pengetahuan/teknologi dan pekerjaan menyebar ke wilayah sekitar."
+      "explanation": "Jawaban benar: B dan E.\n\nB. Kenaikan permintaan terhadap produk sekitar menunjukkan manfaat menyebar.\nE. Transfer teknologi dan penciptaan pekerjaan lokal merupakan spread effect."
     },
     {
       "id": 68,
@@ -2505,26 +2671,26 @@ window.GEOGRAFI_DATA = {
       "level": "C3",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Setelah pusat pertumbuhan dibangun, usaha kecil di sekitar memperoleh pasar dan akses jalan membaik. Dua tanda spread effect adalah ...",
+      "stem": "Setelah kawasan industri berkembang, pemasok kecil di desa memperoleh kontrak baru dan pelatihan teknologi. Dua gejala tersebut menunjukkan ...",
       "options": [
-        "Kenaikan permintaan terhadap produk sekitar menunjukkan manfaat menyebar.",
-        "Transfer teknologi dan penciptaan pekerjaan lokal merupakan spread effect.",
-        "Penarikan seluruh tenaga kerja terampil dari desa adalah backwash effect.",
         "Konsentrasi modal tanpa hubungan ke wilayah sekitar bukan efek sebar.",
-        "Penurunan kegiatan ekonomi wilayah belakang bukan dampak positif."
+        "Penurunan kegiatan ekonomi wilayah belakang tidak dapat dianggap sebagai dampak positif.",
+        "Alih pengetahuan, teknologi, dan kesempatan kerja merupakan bentuk manfaat yang menyebar.",
+        "Permintaan dari pusat pertumbuhan dapat membuka pasar baru bagi produsen di wilayah sekitarnya.",
+        "Penarikan seluruh tenaga kerja terampil dari desa adalah backwash effect."
       ],
       "correct": [
-        0,
-        1
+        2,
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak pusat pertumbuhan (spread effect). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak pusat pertumbuhan (spread effect). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Alih pengetahuan, teknologi, dan kesempatan kerja merupakan bentuk manfaat yang menyebar.",
+        "Tepat. Permintaan dari pusat pertumbuhan dapat membuka pasar baru bagi produsen di wilayah sekitarnya.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak pusat pertumbuhan (spread effect). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Produsen lokal mendapat pasar baru; B. Pengetahuan/teknologi dan pekerjaan menyebar ke wilayah sekitar."
+      "explanation": "Jawaban benar: C dan D.\n\nC. Alih pengetahuan, teknologi, dan kesempatan kerja merupakan bentuk manfaat yang menyebar.\nD. Permintaan dari pusat pertumbuhan dapat membuka pasar baru bagi produsen di wilayah sekitarnya."
     },
     {
       "id": 69,
@@ -2535,24 +2701,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Desa yang dekat kota inti tetap lambat berkembang karena warga kurang terampil dan koperasi tidak aktif. Dua faktor non-fisik yang menghambat adalah ...",
       "options": [
-        "Keterampilan yang rendah membatasi adopsi teknologi dan diversifikasi ekonomi.",
-        "Kelembagaan dan akses modal yang lemah menghambat usaha produktif serta kerja sama.",
         "Jarak yang dekat dengan kota justru memberi peluang akses bila hambatan lain teratasi.",
         "Jalan yang baik saja tidak otomatis menyelesaikan masalah kapasitas SDM.",
-        "Curah hujan termasuk faktor fisik, sedangkan indikator yang ditanyakan adalah non-fisik."
+        "Keterampilan yang rendah membatasi adopsi teknologi dan diversifikasi ekonomi.",
+        "Curah hujan termasuk faktor fisik, sedangkan indikator yang ditanyakan adalah non-fisik.",
+        "Kelembagaan dan akses modal yang lemah menghambat usaha produktif serta kerja sama."
       ],
       "correct": [
-        0,
-        1
+        2,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator faktor penghambat perkembangan desa. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator faktor penghambat perkembangan desa. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Keterampilan yang rendah membatasi adopsi teknologi dan diversifikasi ekonomi.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator faktor penghambat perkembangan desa. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Kelembagaan dan akses modal yang lemah menghambat usaha produktif serta kerja sama."
       ],
-      "explanation": "A. Rendahnya pendidikan/keterampilan penduduk; B. Lemahnya kelembagaan dan akses modal/informasi."
+      "explanation": "Jawaban benar: C dan E.\n\nC. Keterampilan yang rendah membatasi adopsi teknologi dan diversifikasi ekonomi.\nE. Kelembagaan dan akses modal yang lemah menghambat usaha produktif serta kerja sama."
     },
     {
       "id": 70,
@@ -2561,26 +2727,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Sebuah desa memiliki akses jalan menuju kota, tetapi kegiatan ekonomi tetap subsisten. Dua faktor sosial-kelembagaan yang perlu diperiksa adalah ...",
+      "stem": "Desa yang dekat dengan kota masih tertinggal karena warganya sulit mengembangkan usaha. Dua kendala nonfisik yang paling mungkin menjelaskan kondisi tersebut adalah ...",
       "options": [
-        "Keterampilan yang rendah membatasi adopsi teknologi dan diversifikasi ekonomi.",
-        "Kelembagaan dan akses modal yang lemah menghambat usaha produktif serta kerja sama.",
+        "Curah hujan termasuk faktor fisik, sedangkan indikator yang ditanyakan adalah non-fisik.",
         "Jarak yang dekat dengan kota justru memberi peluang akses bila hambatan lain teratasi.",
-        "Jalan yang baik saja tidak otomatis menyelesaikan masalah kapasitas SDM.",
-        "Curah hujan termasuk faktor fisik, sedangkan indikator yang ditanyakan adalah non-fisik."
+        "Jalan yang baik saja belum tentu tidak otomatis menyelesaikan masalah kapasitas SDM.",
+        "Kelembagaan desa yang lemah dan akses pembiayaan yang terbatas menghambat perkembangan ekonomi.",
+        "Pendidikan serta keterampilan yang rendah membatasi kemampuan warga mengembangkan usaha produktif."
       ],
       "correct": [
-        0,
-        1
+        3,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator faktor penghambat perkembangan desa. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator faktor penghambat perkembangan desa. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator faktor penghambat perkembangan desa. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Kelembagaan desa yang lemah dan akses pembiayaan yang terbatas menghambat perkembangan ekonomi.",
+        "Tepat. Pendidikan serta keterampilan yang rendah membatasi kemampuan warga mengembangkan usaha produktif."
       ],
-      "explanation": "A. Rendahnya pendidikan/keterampilan penduduk; B. Lemahnya kelembagaan dan akses modal/informasi."
+      "explanation": "Jawaban benar: D dan E.\n\nD. Kelembagaan desa yang lemah dan akses pembiayaan yang terbatas menghambat perkembangan ekonomi.\nE. Pendidikan serta keterampilan yang rendah membatasi kemampuan warga mengembangkan usaha produktif."
     },
     {
       "id": 71,
@@ -2593,22 +2759,22 @@ window.GEOGRAFI_DATA = {
       "options": [
         "Metropolis merupakan pusat kota besar dengan pengaruh regional luas.",
         "Megalopolis terbentuk dari beberapa metropolitan yang saling menyatu/terhubung.",
-        "Megalopolis bukan sekadar pusat kota tunggal yang lebih besar.",
         "Kota kecil yang terisolasi tidak membentuk megalopolis.",
-        "Jumlah gedung tinggi saja tidak cukup membedakan kedua tahap."
+        "Jumlah gedung tinggi saja tidak cukup membedakan kedua tahap.",
+        "Megalopolis bukan sekadar pusat kota tunggal yang lebih besar."
       ],
       "correct": [
         0,
         1
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Metropolis merupakan pusat kota besar dengan pengaruh regional luas.",
+        "Tepat. Megalopolis terbentuk dari beberapa metropolitan yang saling menyatu/terhubung.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tahap perkembangan kota (metropolis vs megalopolis). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tahap perkembangan kota (metropolis vs megalopolis). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tahap perkembangan kota (metropolis vs megalopolis). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Metropolis berpusat pada satu kota besar; B. Megalopolis terdiri atas beberapa kawasan metropolitan yang terhubung."
+      "explanation": "Jawaban benar: A dan B.\n\nA. Metropolis merupakan pusat kota besar dengan pengaruh regional luas.\nB. Megalopolis terbentuk dari beberapa metropolitan yang saling menyatu/terhubung."
     },
     {
       "id": 72,
@@ -2617,26 +2783,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Dua pusat metropolitan beserta kota-kota di antaranya membentuk koridor urban bersambung. Dibandingkan metropolis tunggal, karakter kawasan tersebut adalah ...",
+      "stem": "Sebuah kawasan perkotaan terdiri atas beberapa metropolitan yang tumbuh saling menyambung. Dua pernyataan yang membedakan metropolis dan megalopolis adalah ...",
       "options": [
-        "Metropolis merupakan pusat kota besar dengan pengaruh regional luas.",
-        "Megalopolis terbentuk dari beberapa metropolitan yang saling menyatu/terhubung.",
+        "Megalopolis terbentuk ketika beberapa kawasan metropolitan saling terhubung dalam koridor perkotaan luas.",
         "Megalopolis bukan sekadar pusat kota tunggal yang lebih besar.",
-        "Kota kecil yang terisolasi tidak membentuk megalopolis.",
+        "Metropolis merupakan kota besar yang menjadi pusat kegiatan dan memiliki pengaruh regional.",
+        "Kota kecil yang terisolasi belum tentu tidak membentuk megalopolis.",
         "Jumlah gedung tinggi saja tidak cukup membedakan kedua tahap."
       ],
       "correct": [
         0,
-        1
+        2
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Megalopolis terbentuk ketika beberapa kawasan metropolitan saling terhubung dalam koridor perkotaan luas.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tahap perkembangan kota (metropolis vs megalopolis). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Metropolis merupakan kota besar yang menjadi pusat kegiatan dan memiliki pengaruh regional.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tahap perkembangan kota (metropolis vs megalopolis). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tahap perkembangan kota (metropolis vs megalopolis). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Metropolis berpusat pada satu kota besar; B. Megalopolis terdiri atas beberapa kawasan metropolitan yang terhubung."
+      "explanation": "Jawaban benar: A dan C.\n\nA. Megalopolis terbentuk ketika beberapa kawasan metropolitan saling terhubung dalam koridor perkotaan luas.\nC. Metropolis merupakan kota besar yang menjadi pusat kegiatan dan memiliki pengaruh regional."
     },
     {
       "id": 73,
@@ -2648,23 +2814,27 @@ window.GEOGRAFI_DATA = {
       "stem": "Jalan baru menghubungkan desa dan kota, tetapi pembangunan perumahan menyebar ke sawah dan hutan terbelah oleh koridor jalan. Dua dampak negatif yang terjadi adalah ...",
       "options": [
         "Akses jalan dapat memicu penyebaran pembangunan dan konversi sawah.",
-        "Jalan baru dapat memotong habitat dan mendorong pola mobilitas berbasis kendaraan.",
+        "Peningkatan keselamatan jalan adalah manfaat jika dirancang baik.",
         "Akses layanan yang meningkat merupakan manfaat, bukan dampak negatif.",
-        "Penguatan angkutan umum dan perlindungan lahan merupakan mitigasi, bukan dampak negatif.",
-        "Peningkatan keselamatan jalan adalah manfaat jika dirancang baik."
+        "Jalan baru dapat memotong habitat dan mendorong pola mobilitas berbasis kendaraan.",
+        "Penguatan angkutan umum dan perlindungan lahan merupakan mitigasi, bukan dampak negatif."
       ],
       "correct": [
         0,
-        1
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Akses jalan dapat memicu penyebaran pembangunan dan konversi sawah.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak konektivitas transportasi desa-kota. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak konektivitas transportasi desa-kota. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Jalan baru dapat memotong habitat dan mendorong pola mobilitas berbasis kendaraan.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak konektivitas transportasi desa-kota. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Urban sprawl yang mengonversi lahan pertanian; B. Fragmentasi habitat/ketergantungan kendaraan akibat koridor jalan."
+      "explanation": "Jawaban benar: A dan D.\n\nA. Akses jalan dapat memicu penyebaran pembangunan dan konversi sawah.\nD. Jalan baru dapat memotong habitat dan mendorong pola mobilitas berbasis kendaraan.",
+      "visual": {
+        "type": "urban-fringe",
+        "caption": "Ilustrasi perubahan kawasan pinggiran kota: koridor jalan baru memicu pembangunan perumahan dan memotong lahan terbuka."
+      }
     },
     {
       "id": 74,
@@ -2673,26 +2843,30 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Pembangunan jalan masif meningkatkan akses, tetapi memicu perkembangan linear yang tidak terkendali. Dua dampak spasial negatif yang perlu diwaspadai adalah ...",
+      "stem": "Jalan penghubung desa-kota mempercepat perjalanan, tetapi juga mendorong pembangunan menyebar. Dua dampak negatif keruangan yang perlu diantisipasi adalah ...",
       "options": [
-        "Akses jalan dapat memicu penyebaran pembangunan dan konversi sawah.",
-        "Jalan baru dapat memotong habitat dan mendorong pola mobilitas berbasis kendaraan.",
-        "Akses layanan yang meningkat merupakan manfaat, bukan dampak negatif.",
+        "Koridor jalan dapat memecah habitat serta mendorong ketergantungan pada kendaraan pribadi.",
         "Penguatan angkutan umum dan perlindungan lahan merupakan mitigasi, bukan dampak negatif.",
-        "Peningkatan keselamatan jalan adalah manfaat jika dirancang baik."
+        "Peningkatan keselamatan jalan adalah manfaat jika dirancang baik.",
+        "Akses layanan yang meningkat merupakan manfaat, bukan dampak negatif.",
+        "Peningkatan akses jalan dapat memicu urban sprawl dan alih fungsi lahan pertanian."
       ],
       "correct": [
         0,
-        1
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Tepat. Koridor jalan dapat memecah habitat serta mendorong ketergantungan pada kendaraan pribadi.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak konektivitas transportasi desa-kota. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak konektivitas transportasi desa-kota. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator dampak konektivitas transportasi desa-kota. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Peningkatan akses jalan dapat memicu urban sprawl dan alih fungsi lahan pertanian."
       ],
-      "explanation": "A. Urban sprawl yang mengonversi lahan pertanian; B. Fragmentasi habitat/ketergantungan kendaraan akibat koridor jalan."
+      "explanation": "Jawaban benar: A dan E.\n\nA. Koridor jalan dapat memecah habitat serta mendorong ketergantungan pada kendaraan pribadi.\nE. Peningkatan akses jalan dapat memicu urban sprawl dan alih fungsi lahan pertanian.",
+      "visual": {
+        "type": "urban-fringe",
+        "caption": "Ilustrasi perubahan kawasan pinggiran kota: koridor jalan baru memicu pembangunan perumahan dan memotong lahan terbuka."
+      }
     },
     {
       "id": 75,
@@ -2703,24 +2877,30 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Dua layanan yang biasanya memiliki range panjang dalam Teori Tempat Sentral adalah ...",
       "options": [
+        "Warung kebutuhan harian umumnya memiliki range pendek.",
         "Layanan medis tersier jarang tersedia sehingga konsumen bersedia menempuh jarak jauh.",
         "Pendidikan tinggi spesialis memiliki jangkauan regional atau lebih luas.",
-        "Warung kebutuhan harian umumnya memiliki range pendek.",
         "Pasar sayur lingkungan biasanya melayani konsumen di sekitar permukiman.",
         "Barang yang mudah diperoleh di banyak tempat tidak membutuhkan perjalanan jauh."
       ],
       "correct": [
-        0,
-        1
+        1,
+        2
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator jangkauan (range) dalam teori tempat sentral. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Layanan medis tersier jarang tersedia sehingga konsumen bersedia menempuh jarak jauh.",
+        "Tepat. Pendidikan tinggi spesialis memiliki jangkauan regional atau lebih luas.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator jangkauan (range) dalam teori tempat sentral. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator jangkauan (range) dalam teori tempat sentral. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Rumah sakit rujukan tersier/spesialis; B. Universitas atau layanan pendidikan tinggi khusus."
+      "explanation": "Jawaban benar: B dan C.\n\nB. Layanan medis tersier jarang tersedia sehingga konsumen bersedia menempuh jarak jauh.\nC. Pendidikan tinggi spesialis memiliki jangkauan regional atau lebih luas.",
+      "visual": {
+        "type": "central-range",
+        "caption": "Ilustrasi pusat pelayanan dan daerah jangkauan (range). Layanan berjangkauan panjang melayani permukiman pada wilayah yang lebih luas.",
+        "centerLabel": "Pusat layanan",
+        "rangeLabel": "Daerah jangkauan"
+      }
     },
     {
       "id": 76,
@@ -2729,26 +2909,32 @@ window.GEOGRAFI_DATA = {
       "level": "C3",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Penduduk bersedia melakukan perjalanan lintas kabupaten untuk memperoleh layanan tertentu. Dua contoh yang paling sesuai adalah ...",
+      "stem": "Penduduk desa bersedia melakukan perjalanan jauh untuk memperoleh layanan yang sangat khusus. Dua layanan yang umumnya memiliki range panjang adalah ...",
       "options": [
-        "Layanan medis tersier jarang tersedia sehingga konsumen bersedia menempuh jarak jauh.",
-        "Pendidikan tinggi spesialis memiliki jangkauan regional atau lebih luas.",
+        "Barang yang mudah diperoleh di banyak tempat tidak membutuhkan perjalanan jauh.",
+        "Perguruan tinggi dengan program spesialis memiliki daerah pelayanan regional.",
         "Warung kebutuhan harian umumnya memiliki range pendek.",
-        "Pasar sayur lingkungan biasanya melayani konsumen di sekitar permukiman.",
-        "Barang yang mudah diperoleh di banyak tempat tidak membutuhkan perjalanan jauh."
+        "Rumah sakit rujukan dengan layanan sangat khusus menarik pasien dari wilayah yang luas.",
+        "Pasar sayur lingkungan biasanya melayani konsumen di sekitar permukiman."
       ],
       "correct": [
-        0,
-        1
+        1,
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator jangkauan (range) dalam teori tempat sentral. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Perguruan tinggi dengan program spesialis memiliki daerah pelayanan regional.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator jangkauan (range) dalam teori tempat sentral. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Rumah sakit rujukan dengan layanan sangat khusus menarik pasien dari wilayah yang luas.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator jangkauan (range) dalam teori tempat sentral. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Rumah sakit rujukan tersier/spesialis; B. Universitas atau layanan pendidikan tinggi khusus."
+      "explanation": "Jawaban benar: B dan D.\n\nB. Perguruan tinggi dengan program spesialis memiliki daerah pelayanan regional.\nD. Rumah sakit rujukan dengan layanan sangat khusus menarik pasien dari wilayah yang luas.",
+      "visual": {
+        "type": "central-range",
+        "caption": "Ilustrasi pusat pelayanan dan daerah jangkauan (range). Layanan berjangkauan panjang melayani permukiman pada wilayah yang lebih luas.",
+        "centerLabel": "Pusat layanan",
+        "rangeLabel": "Daerah jangkauan"
+      }
     },
     {
       "id": 77,
@@ -2759,24 +2945,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Kota industri bergantung pada tenaga kerja dari desa sekitar. Dua upaya kota untuk menjaga hubungan node-hinterland tetap harmonis adalah ...",
       "options": [
-        "Transportasi yang aman menghubungkan tenaga kerja hinterland ke node secara teratur.",
-        "Pelatihan dan perlindungan tenaga kerja meningkatkan manfaat ekonomi bagi penduduk desa.",
-        "Menekan upah tanpa perlindungan dapat memperburuk ketimpangan.",
         "Mengabaikan dampak lingkungan memicu konflik antara pusat dan wilayah belakang.",
-        "Mengambil tenaga kerja tanpa investasi sosial menciptakan hubungan ekstraktif."
+        "Transportasi yang aman menghubungkan tenaga kerja hinterland ke node secara teratur.",
+        "Mengambil tenaga kerja tanpa investasi sosial menciptakan hubungan ekstraktif.",
+        "Menekan upah tanpa perlindungan dapat memperburuk ketimpangan.",
+        "Pelatihan dan perlindungan tenaga kerja meningkatkan manfaat ekonomi bagi penduduk desa."
       ],
       "correct": [
-        0,
-        1
+        1,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator harmonisasi interaksi node dan hinterland. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Transportasi yang aman menghubungkan tenaga kerja hinterland ke node secara teratur.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator harmonisasi interaksi node dan hinterland. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator harmonisasi interaksi node dan hinterland. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Pelatihan dan perlindungan tenaga kerja meningkatkan manfaat ekonomi bagi penduduk desa."
       ],
-      "explanation": "A. Menyediakan akses transportasi pekerja yang aman; B. Meningkatkan keterampilan, perlindungan, dan upah layak."
+      "explanation": "Jawaban benar: B dan E.\n\nB. Transportasi yang aman menghubungkan tenaga kerja hinterland ke node secara teratur.\nE. Pelatihan dan perlindungan tenaga kerja meningkatkan manfaat ekonomi bagi penduduk desa."
     },
     {
       "id": 78,
@@ -2785,26 +2971,26 @@ window.GEOGRAFI_DATA = {
       "level": "C4",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Perusahaan di kota inti merekrut banyak pekerja dari desa pemasok. Kebijakan apa yang menunjukkan hubungan yang adil dan berkelanjutan?",
+      "stem": "Kota industri mempekerjakan warga dari desa sekitarnya. Dua kebijakan yang membuat hubungan pusat dan hinterland lebih adil adalah ...",
       "options": [
-        "Transportasi yang aman menghubungkan tenaga kerja hinterland ke node secara teratur.",
-        "Pelatihan dan perlindungan tenaga kerja meningkatkan manfaat ekonomi bagi penduduk desa.",
         "Menekan upah tanpa perlindungan dapat memperburuk ketimpangan.",
         "Mengabaikan dampak lingkungan memicu konflik antara pusat dan wilayah belakang.",
+        "Pelatihan, upah layak, dan perlindungan pekerja membuat manfaat hubungan node-hinterland lebih merata.",
+        "Layanan transportasi pekerja yang aman dan terjangkau memperkuat hubungan kota dengan desa pemasok tenaga kerja.",
         "Mengambil tenaga kerja tanpa investasi sosial menciptakan hubungan ekstraktif."
       ],
       "correct": [
-        0,
-        1
+        2,
+        3
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator harmonisasi interaksi node dan hinterland. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator harmonisasi interaksi node dan hinterland. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Pelatihan, upah layak, dan perlindungan pekerja membuat manfaat hubungan node-hinterland lebih merata.",
+        "Tepat. Layanan transportasi pekerja yang aman dan terjangkau memperkuat hubungan kota dengan desa pemasok tenaga kerja.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator harmonisasi interaksi node dan hinterland. Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji."
       ],
-      "explanation": "A. Menyediakan akses transportasi pekerja yang aman; B. Meningkatkan keterampilan, perlindungan, dan upah layak."
+      "explanation": "Jawaban benar: C dan D.\n\nC. Pelatihan, upah layak, dan perlindungan pekerja membuat manfaat hubungan node-hinterland lebih merata.\nD. Layanan transportasi pekerja yang aman dan terjangkau memperkuat hubungan kota dengan desa pemasok tenaga kerja."
     },
     {
       "id": 79,
@@ -2815,24 +3001,24 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih tepat 2 jawaban",
       "stem": "Pada tahap Eopolis, dua aktivitas dominan yang menjadi fokus pembangunan adalah ...",
       "options": [
-        "Pertanian menjadi basis kegiatan ekonomi pada tahap awal Eopolis.",
-        "Peternakan dan kegiatan primer lain masih mendominasi aktivitas wilayah.",
+        "Jaringan komuter metropolitan belum menjadi aktivitas dominan pada tahap awal.",
         "Industri metropolitan dan jasa keuangan global bukan ciri Eopolis.",
+        "Pertanian menjadi basis kegiatan ekonomi pada tahap awal Eopolis.",
         "Pusat perdagangan internasional skala besar lebih sesuai kota tingkat lanjut.",
-        "Jaringan komuter metropolitan belum menjadi aktivitas dominan pada tahap awal."
+        "Peternakan dan kegiatan primer lain masih mendominasi aktivitas wilayah."
       ],
       "correct": [
-        0,
-        1
+        2,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tahap perkembangan kota (eopolis). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tahap perkembangan kota (eopolis). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Pertanian menjadi basis kegiatan ekonomi pada tahap awal Eopolis.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tahap perkembangan kota (eopolis). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Peternakan dan kegiatan primer lain masih mendominasi aktivitas wilayah."
       ],
-      "explanation": "A. Pertanian; B. Peternakan dan kegiatan primer lokal."
+      "explanation": "Jawaban benar: C dan E.\n\nC. Pertanian menjadi basis kegiatan ekonomi pada tahap awal Eopolis.\nE. Peternakan dan kegiatan primer lain masih mendominasi aktivitas wilayah."
     },
     {
       "id": 80,
@@ -2841,26 +3027,26 @@ window.GEOGRAFI_DATA = {
       "level": "C2",
       "type": "complex",
       "typeLabel": "Pilih tepat 2 jawaban",
-      "stem": "Permukiman awal berkembang dari desa menjadi embrio kota. Kegiatan ekonomi apa yang masih paling kuat pada tahap Eopolis?",
+      "stem": "Permukiman awal tumbuh dari komunitas agraris menjadi embrio kota. Dua kegiatan ekonomi yang masih dominan pada tahap Eopolis adalah ...",
       "options": [
-        "Pertanian menjadi basis kegiatan ekonomi pada tahap awal Eopolis.",
-        "Peternakan dan kegiatan primer lain masih mendominasi aktivitas wilayah.",
-        "Industri metropolitan dan jasa keuangan global bukan ciri Eopolis.",
         "Pusat perdagangan internasional skala besar lebih sesuai kota tingkat lanjut.",
-        "Jaringan komuter metropolitan belum menjadi aktivitas dominan pada tahap awal."
+        "Jaringan komuter metropolitan belum menjadi aktivitas dominan pada tahap awal.",
+        "Industri metropolitan dan jasa keuangan global bukan ciri Eopolis.",
+        "Peternakan dan kegiatan primer lain masih menjadi bagian penting basis ekonomi tahap Eopolis.",
+        "Eopolis merupakan tahap awal permukiman perkotaan yang masih didominasi kegiatan agraris."
       ],
       "correct": [
-        0,
-        1
+        3,
+        4
       ],
       "reasons": [
-        0,
-        1,
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan.",
-        "Pilihan ini tidak menjawab indikator yang ditanyakan."
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tahap perkembangan kota (eopolis). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tahap perkembangan kota (eopolis). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Belum tepat. Opsi ini tidak menjawab aspek yang diminta dalam indikator tahap perkembangan kota (eopolis). Cocokkan kembali pernyataan dengan konteks kasus dan konsep yang diuji.",
+        "Tepat. Peternakan dan kegiatan primer lain masih menjadi bagian penting basis ekonomi tahap Eopolis.",
+        "Tepat. Eopolis merupakan tahap awal permukiman perkotaan yang masih didominasi kegiatan agraris."
       ],
-      "explanation": "A. Pertanian; B. Peternakan dan kegiatan primer lokal."
+      "explanation": "Jawaban benar: D dan E.\n\nD. Peternakan dan kegiatan primer lain masih menjadi bagian penting basis ekonomi tahap Eopolis.\nE. Eopolis merupakan tahap awal permukiman perkotaan yang masih didominasi kegiatan agraris."
     }
   ]
 };
