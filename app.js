@@ -87,7 +87,7 @@ function questionVisual(q){
       '<rect x="310" y="20" width="140" height="27" rx="13" fill="#fff" stroke="#d8c3b9"/><text x="380" y="38" text-anchor="middle" font-size="12" font-weight="800" fill="#a34e3b">Titik henti (?)</text><text x="380" y="195" text-anchor="middle" font-size="13" fill="#526b75">Jarak antarkota = '+v.distanceKm+' km</text></svg>';
   } else if(v.type==='network-beta' || v.type==='network-cycle'){
     var n=v.nodes||4;
-    var pts=n===5?[[380,43],[520,91],[480,178],[280,178],[240,91]]:[[380,35],[500,70],[555,137],[500,195],[380,205],[260,195],[205,137],[260,70]];
+    var pts=n===5?[[380,43],[520,91],[480,178],[280,178],[240,91]]:(n===4?[[300,55],[500,55],[500,175],[300,175]]:[[380,35],[500,70],[555,137],[500,195],[380,205],[260,195],[205,137],[260,70]]);
     var edges=v.type==='network-cycle'?[[0,1],[1,2],[2,3],[3,0]]:(n===5?[[0,1],[1,2],[2,3],[3,4],[4,0],[0,2],[1,3],[2,4]]:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,0],[0,4],[1,5]]);
     var linkSvg='',nodeSvg='';
     edges.slice(0,v.edges||edges.length).forEach(function(e){linkSvg+='<line x1="'+pts[e[0]][0]+'" y1="'+pts[e[0]][1]+'" x2="'+pts[e[1]][0]+'" y2="'+pts[e[1]][1]+'" stroke="#6f9c98" stroke-width="4" stroke-linecap="round"/>';});
