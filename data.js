@@ -1379,23 +1379,23 @@ window.GEOGRAFI_DATA = {
       "typeLabel": "Pilih 1 jawaban",
       "stem": "Perhatikan tiga diagram model struktur ruang kota (I, II, dan III). Model manakah yang menggambarkan Teori Sektoral Homer Hoyt?",
       "options": [
-        "Model III saja",
-        "Model I dan III",
-        "Model II saja",
-        "Model II dan III",
-        "Model I saja"
+        "Model I adalah sektoral, Model II konsentris, dan Model III inti berganda.",
+        "Ketiga model menggunakan satu pusat dan zona yang selalu melingkar.",
+        "Model I adalah konsentris, Model II sektoral, dan Model III inti berganda.",
+        "Model I inti berganda, Model II sektoral, dan Model III konsentris.",
+        "Model I dan II memiliki banyak pusat kegiatan, sedangkan Model III hanya satu pusat."
       ],
       "correct": [
         2
       ],
       "reasons": [
-        "Model III adalah model inti berganda Harris-Ullman, yang memiliki beberapa pusat kegiatan.",
-        "Kombinasi model tersebut tidak menunjukkan satu model sektoral Hoyt secara tepat.",
-        "Tepat. Model II saja",
-        "Kombinasi model tersebut tidak menunjukkan satu model sektoral Hoyt secara tepat.",
-        "Model I adalah model konsentris Burgess, yang menggunakan zona melingkar."
+        "Belum tepat. Model I pada diagram berbentuk zona melingkar, bukan sektor.",
+        "Belum tepat. Diagram II menunjukkan irisan sektor, sedangkan diagram III memiliki beberapa pusat kegiatan.",
+        "Tepat. Model I adalah konsentris, Model II sektoral, dan Model III inti berganda.",
+        "Belum tepat. Urutan identifikasi model pada pernyataan ini tertukar.",
+        "Belum tepat. Model I dan II tidak menggambarkan beberapa pusat kegiatan."
       ],
-      "explanation": "Jawaban benar: C.\n\nModel II adalah Teori Sektoral Hoyt. Teori ini menggambarkan perkembangan kota dalam irisan atau sektor yang memanjang dari pusat kota, sering mengikuti koridor transportasi.",
+      "explanation": "Jawaban benar: C.\n\nModel I adalah Teori Konsentris Burgess, Model II adalah Teori Sektoral Hoyt, dan Model III adalah Teori Inti Berganda Harris-Ullman. Ketiganya dibedakan berdasarkan susunan zona dan pusat kegiatan kota.",
       "visual": {
         "type": "urban-models",
         "caption": "Tiga pola ideal struktur ruang kota. Identifikasi bentuk zonasi berdasarkan susunan lingkaran, sektor, dan beberapa pusat kegiatan."
@@ -1429,7 +1429,7 @@ window.GEOGRAFI_DATA = {
       "explanation": "Jawaban benar: E.\n\nNomor 5 menunjukkan permukiman kelas atas. Dalam model Hoyt, kawasan ini berkembang sebagai sektor yang relatif jauh dari industri berat dan memiliki kualitas lingkungan lebih baik.",
       "visual": {
         "type": "sectoral-zones",
-        "caption": "Diagram sektoral bernomor: 1 pusat bisnis, 2 perdagangan grosir/industri ringan, 3 permukiman kelas bawah, 4 permukiman kelas menengah, 5 permukiman kelas atas."
+        "caption": "Diagram Teori Sektoral dengan penomoran zona. Perhatikan posisi nomor pada sektor yang memanjang keluar dari pusat kota."
       }
     },
     {
