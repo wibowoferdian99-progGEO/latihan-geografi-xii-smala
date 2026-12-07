@@ -1596,9 +1596,9 @@ window.GEOGRAFI_DATA = {
       "explanation": "Jawaban benar: D.\n\nd = 30/(1 + √(400.000/100.000)) = 30/(1+2) = 10 km.",
       "visual": {
         "type": "breaking-point",
-        "caption": "Skema dua kota dan lokasi titik henti. Titik henti dihitung dengan mempertimbangkan perbandingan populasi serta jarak antarkota.",
+        "caption": "Skema dua kota dan lokasi titik henti yang belum dihitung. Perbandingan populasi serta jarak antarkota digunakan untuk menentukan titik pelayanan.",
         "cityA": {
-          "name": "Kota A/X",
+          "name": "Kota A",
           "population": 400000
         },
         "cityB": {
@@ -1636,9 +1636,9 @@ window.GEOGRAFI_DATA = {
       "explanation": "Jawaban benar: E.\n\nd = 40/(1 + √(900.000/100.000)) = 40/(1+3) = 10 km.",
       "visual": {
         "type": "breaking-point",
-        "caption": "Skema dua kota dan lokasi titik henti. Titik henti dihitung dengan mempertimbangkan perbandingan populasi serta jarak antarkota.",
+        "caption": "Skema dua kota dan lokasi titik henti yang belum dihitung. Perbandingan populasi serta jarak antarkota digunakan untuk menentukan titik pelayanan.",
         "cityA": {
-          "name": "Kota A/X",
+          "name": "Kota X",
           "population": 900000
         },
         "cityB": {
@@ -2136,9 +2136,9 @@ window.GEOGRAFI_DATA = {
       "explanation": "Jawaban benar: C.\n\nd = 50/(1 + √(800.000/200.000)) = 50/(1+2) = 16,7 km.",
       "visual": {
         "type": "breaking-point",
-        "caption": "Skema dua kota dan lokasi titik henti. Titik henti dihitung dengan mempertimbangkan perbandingan populasi serta jarak antarkota.",
+        "caption": "Skema dua kota dan lokasi titik henti yang belum dihitung. Perbandingan populasi serta jarak antarkota digunakan untuk menentukan titik pelayanan.",
         "cityA": {
-          "name": "Kota A/M",
+          "name": "Kota A",
           "population": 800000
         },
         "cityB": {
@@ -2176,9 +2176,9 @@ window.GEOGRAFI_DATA = {
       "explanation": "Jawaban benar: D.\n\nd = 24/(1 + √(500.000/125.000)) = 24/(1+2) = 8 km.",
       "visual": {
         "type": "breaking-point",
-        "caption": "Skema dua kota dan lokasi titik henti. Titik henti dihitung dengan mempertimbangkan perbandingan populasi serta jarak antarkota.",
+        "caption": "Skema dua kota dan lokasi titik henti yang belum dihitung. Perbandingan populasi serta jarak antarkota digunakan untuk menentukan titik pelayanan.",
         "cityA": {
-          "name": "Kota A/M",
+          "name": "Kota M",
           "population": 500000
         },
         "cityB": {
