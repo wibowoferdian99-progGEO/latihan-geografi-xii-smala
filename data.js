@@ -1377,7 +1377,7 @@ window.GEOGRAFI_DATA = {
       "level": "C3",
       "type": "single",
       "typeLabel": "Pilih 1 jawaban",
-      "stem": "Perhatikan tiga diagram model struktur ruang kota (I, II, dan III). Model manakah yang menggambarkan Teori Sektoral Homer Hoyt?",
+      "stem": "Perhatikan tiga diagram model struktur ruang kota (I, II, dan III). Pernyataan mana yang memasangkan setiap diagram dengan teori yang tepat?",
       "options": [
         "Model I adalah sektoral, Model II konsentris, dan Model III inti berganda.",
         "Ketiga model menggunakan satu pusat dan zona yang selalu melingkar.",
